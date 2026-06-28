@@ -1,0 +1,396 @@
+{% extends "base.html" %} {% block title %}Pratik Yap - LinguaAI{% endblock %}
+{% block content %}
+<section class="page-header premium-header">
+  <div class="container">
+    <h1 data-aos="fade-up">🧠 Pratik Yap</h1>
+    <p data-aos="fade-up" data-delay="100">
+      Kelime bilgini test et ve seviyeni yükselt
+    </p>
+  </div>
+</section>
+
+<section class="practice-section">
+  <div class="container">
+    <div class="practice-settings" data-aos="fade-up">
+      <div class="settings-card">
+        <div class="settings-header">
+          <span class="settings-icon">⚙️</span>
+          <h3>Pratik Ayarları</h3>
+        </div>
+        <div class="settings-grid">
+          <div class="form-group">
+            <label><i class="fas fa-layer-group"></i> Seviye</label>
+            <select id="practiceLevel">
+              <option value="all">🎯 Karışık (Seviye Belirleme)</option>
+              {% for level in levels %}
+              <option value="{{ level }}">{{ level }}</option>
+              {% endfor %}
+            </select>
+            <small>Karışık seçeneği seviyeni belirler</small>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-question-circle"></i> Soru Sayısı</label>
+            <input
+              type="number"
+              id="questionCount"
+              value="15"
+              min="5"
+              max="30"
+            />
+            <small>Daha fazla soru = daha doğru seviye tespiti</small>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-tag"></i> Soru Türü</label>
+            <select id="practiceType">
+              <option value="all">📚 Tümü</option>
+              <option value="fill_blank">✏️ Boşluk Doldur</option>
+              <option value="word_match">🔤 Kelime Eşleştir</option>
+              <option value="grammar">📖 Gramer</option>
+            </select>
+          </div>
+        </div>
+        <button id="startPractice" class="btn btn-primary btn-block btn-glow">
+          <i class="fas fa-play"></i> Pratiğe Başla
+        </button>
+      </div>
+    </div>
+
+    <div id="practiceContainer" style="display: none" data-aos="fade-up">
+      <div class="progress-container">
+        <div class="progress-info">
+          <span id="progressText">Soru 1/15</span>
+          <span id="scoreText">✅ 0 doğru</span>
+          <span id="levelText">A1</span>
+          <span id="questionCounter">0/0</span>
+        </div>
+        <div class="progress-bar">
+          <div id="progressFill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div id="questionContainer" class="question-card">
+        <div class="question-header">
+          <div class="question-left">
+            <span id="questionNumber" class="question-number">1/15</span>
+            <span id="questionBadge" class="question-badge">A1</span>
+          </div>
+          <span id="questionType" class="question-type">Boşluk Doldur</span>
+        </div>
+
+        <div id="questionText" class="question-text"></div>
+
+        <div id="optionsContainer" class="options-grid"></div>
+
+        <div id="feedback" style="display: none" class="feedback-box"></div>
+
+        <div
+          id="explanationContainer"
+          style="display: none"
+          class="explanation-box"
+        >
+          <i class="fas fa-lightbulb"></i>
+          <div>
+            <strong>Türkçe Açıklama:</strong>
+            <span id="explanationText"></span>
+          </div>
+        </div>
+
+        <button
+          id="nextQuestion"
+          class="btn btn-secondary"
+          style="display: none"
+        >
+          <i class="fas fa-arrow-right"></i> Sonraki Soru
+        </button>
+      </div>
+
+      <div id="resultContainer" style="display: none" class="result-card">
+        <div class="result-icon">🎉</div>
+        <h2>Test Tamamlandı!</h2>
+        <div id="resultScore" class="result-score"></div>
+        <div class="result-stats">
+          <div class="stat-item">
+            <span class="stat-value" id="correctCount">0</span>
+            <span class="stat-label">Doğru</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="wrongCount">0</span>
+            <span class="stat-label">Yanlış</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="accuracyResult">0%</span>
+            <span class="stat-label">Başarı</span>
+          </div>
+        </div>
+        <div class="result-details">
+          <div class="result-detail-item">
+            <span class="detail-label">📊 Doğru</span>
+            <span class="detail-value" id="detailCorrect">0</span>
+          </div>
+          <div class="result-detail-item">
+            <span class="detail-label">❌ Yanlış</span>
+            <span class="detail-value" id="detailWrong">0</span>
+          </div>
+          <div class="result-detail-item">
+            <span class="detail-label">⭐ Belirlenen Seviye</span>
+            <span class="detail-value" id="detailLevel">-</span>
+          </div>
+        </div>
+        <div class="result-actions">
+          <button id="restartPractice" class="btn btn-primary">
+            <i class="fas fa-redo"></i> Tekrar Dene
+          </button>
+          <a href="/words" class="btn btn-outline">
+            <i class="fas fa-book"></i> Kelimelere Dön
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  let questions = [];
+  let currentQuestion = 0;
+  let score = 0;
+  let wrong = 0;
+  let currentLevel = "A1";
+
+  const typeLabels = {
+    fill_blank: "✏️ Boşluk Doldur",
+    word_match: "🔤 Kelime Eşleştir",
+    grammar: "📖 Gramer",
+  };
+
+  document
+    .getElementById("startPractice")
+    .addEventListener("click", function () {
+      const level = document.getElementById("practiceLevel").value;
+      const count =
+        parseInt(document.getElementById("questionCount").value) || 15;
+      const type = document.getElementById("practiceType").value;
+      currentLevel = level;
+
+      this.disabled = true;
+      this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Yükleniyor...';
+
+      fetch("/api/practice", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ level: level, count: count, type: type }),
+      })
+        .then((r) => r.json())
+        .then((data) => {
+          if (data.success) {
+            questions = data.questions;
+            currentQuestion = 0;
+            score = 0;
+            wrong = 0;
+            document.getElementById("practiceContainer").style.display =
+              "block";
+            document.getElementById("startPractice").style.display = "none";
+            showQuestion();
+          } else {
+            alert("Hata: " + data.error);
+          }
+        })
+        .catch((err) => alert("Hata: " + err.message))
+        .finally(() => {
+          this.disabled = false;
+          this.innerHTML = '<i class="fas fa-play"></i> Pratiğe Başla';
+        });
+    });
+
+  function showQuestion() {
+    if (currentQuestion >= questions.length) {
+      showResult();
+      return;
+    }
+
+    const q = questions[currentQuestion];
+    const total = questions.length;
+
+    document.getElementById("questionNumber").textContent =
+      currentQuestion + 1 + "/" + total;
+    document.getElementById("levelText").textContent = q.level || "A1";
+    document.getElementById("progressText").textContent =
+      "Soru " + (currentQuestion + 1) + "/" + total;
+    document.getElementById("scoreText").textContent = "✅ " + score + " doğru";
+    document.getElementById("questionCounter").textContent =
+      currentQuestion + 1 + "/" + total;
+
+    const progress = (currentQuestion / total) * 100;
+    document.getElementById("progressFill").style.width = progress + "%";
+
+    document.getElementById("questionBadge").textContent = q.level || "A1";
+    document.getElementById("questionType").textContent =
+      typeLabels[q.type] || "Soru";
+
+    const questionText = document.getElementById("questionText");
+    if (q.type === "fill_blank") {
+      questionText.innerHTML = q.question.replace(
+        "___",
+        '<span class="blank-highlight">______</span>',
+      );
+    } else {
+      questionText.textContent = q.question;
+    }
+
+    const optionsContainer = document.getElementById("optionsContainer");
+    optionsContainer.innerHTML = "";
+
+    const shuffledOptions = [...q.options];
+    for (let i = shuffledOptions.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffledOptions[i], shuffledOptions[j]] = [
+        shuffledOptions[j],
+        shuffledOptions[i],
+      ];
+    }
+
+    shuffledOptions.forEach((option) => {
+      const btn = document.createElement("button");
+      btn.className = "option-btn";
+      btn.textContent = option;
+      btn.dataset.correct = option === q.correct;
+      btn.onclick = () => checkAnswer(btn, q);
+      optionsContainer.appendChild(btn);
+    });
+
+    document.getElementById("feedback").style.display = "none";
+    document.getElementById("explanationContainer").style.display = "none";
+    document.getElementById("nextQuestion").style.display = "none";
+    document.getElementById("resultContainer").style.display = "none";
+  }
+
+  function checkAnswer(btn, q) {
+    const allBtns = document.querySelectorAll(".option-btn");
+    allBtns.forEach((b) => (b.disabled = true));
+
+    const isCorrect = btn.dataset.correct === "true";
+    const feedback = document.getElementById("feedback");
+
+    allBtns.forEach((b) => {
+      if (b.dataset.correct === "true") {
+        b.style.background = "rgba(0,214,143,0.2)";
+        b.style.borderColor = "#00D68F";
+      } else if (!isCorrect && b === btn) {
+        b.style.background = "rgba(255,107,107,0.2)";
+        b.style.borderColor = "#FF6B6B";
+      }
+    });
+
+    if (isCorrect) {
+      score++;
+      feedback.innerHTML = "✅ Doğru! 🎉";
+      feedback.className = "feedback-box correct";
+    } else {
+      wrong++;
+      feedback.innerHTML =
+        "❌ Yanlış! Doğru cevap: <strong>" + q.correct + "</strong>";
+      feedback.className = "feedback-box wrong";
+    }
+
+    feedback.style.display = "block";
+
+    if (q.explanation) {
+      document.getElementById("explanationText").textContent = q.explanation;
+      document.getElementById("explanationContainer").style.display = "flex";
+    }
+
+    document.getElementById("nextQuestion").style.display = "inline-flex";
+    document.getElementById("scoreText").textContent = "✅ " + score + " doğru";
+  }
+
+  document
+    .getElementById("nextQuestion")
+    .addEventListener("click", function () {
+      currentQuestion++;
+      showQuestion();
+    });
+
+  function showResult() {
+    document.getElementById("questionContainer").style.display = "none";
+    document.getElementById("resultContainer").style.display = "block";
+    document.getElementById("progressFill").style.width = "100%";
+    document.getElementById("progressText").textContent = "Tamamlandı!";
+
+    const total = questions.length;
+    const percentage = Math.round((score / total) * 100);
+
+    let determinedLevel = "A1";
+    if (currentLevel === "all") {
+      if (percentage >= 90) determinedLevel = "C1";
+      else if (percentage >= 75) determinedLevel = "B2";
+      else if (percentage >= 60) determinedLevel = "B1";
+      else if (percentage >= 45) determinedLevel = "A2";
+      else determinedLevel = "A1";
+    } else {
+      determinedLevel = currentLevel;
+    }
+
+    document.getElementById("resultScore").innerHTML = `
+        <div class="score-number">${score}/${total}</div>
+        <div class="score-label">${percentage >= 70 ? "🎉 Tebrikler! Seviyene hakimsin!" : "📖 Biraz daha pratik yapmalısın!"}</div>
+        <div style="margin-top: 8px; font-size: 0.9rem; color: var(--text-secondary);">
+            ${currentLevel === "all" ? "🔍 Seviyen belirlendi: " + determinedLevel : "📚 Seçilen seviye: " + determinedLevel}
+        </div>
+    `;
+
+    document.getElementById("correctCount").textContent = score;
+    document.getElementById("wrongCount").textContent = wrong;
+    document.getElementById("accuracyResult").textContent = percentage + "%";
+
+    document.getElementById("detailCorrect").textContent = score;
+    document.getElementById("detailWrong").textContent = wrong;
+    document.getElementById("detailLevel").textContent = determinedLevel;
+  }
+
+  document
+    .getElementById("restartPractice")
+    .addEventListener("click", function () {
+      document.getElementById("practiceContainer").style.display = "none";
+      document.getElementById("startPractice").style.display = "block";
+      document.getElementById("questionContainer").style.display = "block";
+      document.getElementById("resultContainer").style.display = "none";
+    });
+</script>
+
+<style>
+  .explanation-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    background: rgba(108, 99, 255, 0.08);
+    border: 1px solid rgba(108, 99, 255, 0.2);
+    border-radius: var(--radius-sm);
+    margin: 16px 0;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    text-align: left;
+  }
+
+  .explanation-box i {
+    font-size: 1.2rem;
+    color: var(--primary);
+    margin-top: 2px;
+  }
+
+  .explanation-box strong {
+    color: var(--text-primary);
+  }
+
+  .settings-card small {
+    display: block;
+    color: var(--text-muted);
+    font-size: 0.7rem;
+    margin-top: 2px;
+  }
+
+  #questionCounter {
+    font-weight: 600;
+    color: var(--primary);
+  }
+</style>
+{% endblock %}

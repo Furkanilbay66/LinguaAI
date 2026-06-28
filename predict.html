@@ -1,0 +1,194 @@
+{% extends "base.html" %} {% block title %}Seviye Belirle - LinguaAI{% endblock
+%} {% block content %}
+<section class="page-header premium-header">
+  <div class="container">
+    <h1 data-aos="fade-up">🎯 Seviyeni Belirle</h1>
+    <p data-aos="fade-up" data-delay="100">
+      Bir İngilizce kelime gir, yapay zeka seviyeni tahmin etsin
+    </p>
+  </div>
+</section>
+
+<section class="predict-section">
+  <div class="container">
+    <div class="predict-grid">
+      <div class="form-wrapper" data-aos="fade-right">
+        <div class="form-card">
+          <div class="form-header">
+            <h3><i class="fas fa-sliders-h"></i> Kelime Girişi</h3>
+            <span class="form-badge">AI Destekli</span>
+          </div>
+          <form method="POST" class="premium-form" id="predictForm">
+            <div class="form-group">
+              <label><i class="fas fa-font"></i> İngilizce Kelime</label>
+              <input
+                type="text"
+                name="word"
+                id="wordInput"
+                placeholder="Örn: beautiful, quickly, understand"
+                value="{{ request.form.get('word', '') }}"
+                required
+              />
+              <small
+                >Örnek kelimeler:
+                <span class="example-words" onclick="fillExample('beautiful')"
+                  >beautiful</span
+                >,
+                <span class="example-words" onclick="fillExample('quickly')"
+                  >quickly</span
+                >,
+                <span class="example-words" onclick="fillExample('understand')"
+                  >understand</span
+                >
+              </small>
+            </div>
+
+            <div class="form-hint">
+              <i class="fas fa-info-circle"></i>
+              Kelime uzunluğu, hece sayısı ve türü analiz edilir
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-primary btn-block btn-glow"
+              id="predictBtn"
+            >
+              <i class="fas fa-graduation-cap"></i> Seviyemi Öğren
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="result-wrapper" data-aos="fade-left">
+        {% if result %}
+        <div class="result-card premium-result">
+          <div class="result-header">
+            <span class="result-icon">🎯</span>
+            <h3>Seviye Sonucu</h3>
+          </div>
+
+          <div class="result-level-display">
+            <span class="level-big">{{ result.level }}</span>
+            <span class="level-label">Seviyen</span>
+          </div>
+
+          <div class="result-details">
+            <div class="detail-item">
+              <span class="detail-label">📝 Kelime</span>
+              <span class="detail-value highlight-word">{{ result.word }}</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">📚 Tür</span>
+              <span class="detail-value">{{ result.word_type }}</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">📏 Harf Sayısı</span>
+              <span class="detail-value">{{ result.length }}</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">📊 Güven Oranı</span>
+              <span class="detail-value confidence"
+                >{{ result.confidence }}%</span
+              >
+            </div>
+          </div>
+
+          <div class="result-confidence-bar">
+            <div class="confidence-track">
+              <div
+                class="confidence-fill"
+                style="width: {{ result.confidence }}%;"
+              ></div>
+            </div>
+          </div>
+
+          <div
+            class="result-message"
+            style="
+              background: rgba(0, 214, 143, 0.1);
+              border: 1px solid #00d68f;
+            "
+          >
+            <i class="fas fa-check-circle" style="color: #00d68f"></i>
+            Bu kelime <strong>{{ result.level }}</strong> seviyesine ait!
+          </div>
+
+          <div class="result-actions">
+            <a
+              href="/words?level={{ result.level }}"
+              class="btn btn-secondary btn-block"
+            >
+              <i class="fas fa-book"></i> {{ result.level }} Kelimeleri Gör
+            </a>
+            <a href="/practice" class="btn btn-outline btn-block">
+              <i class="fas fa-brain"></i> Pratik Yap
+            </a>
+          </div>
+        </div>
+        {% elif error %}
+        <div class="alert error">
+          <i class="fas fa-exclamation-circle"></i> {{ error }}
+        </div>
+        {% else %}
+        <div class="placeholder-card premium-placeholder">
+          <div class="placeholder-icon">📝</div>
+          <h3>Bir Kelime Gir</h3>
+          <p>
+            Bir İngilizce kelime girerek<br />seviyeni öğren ve kelime bilgini
+            geliştir.
+          </p>
+          <div class="placeholder-badges">
+            <span class="badge">A1-C1</span>
+            <span class="badge">Sıfat/Zarf/Fiil</span>
+            <span class="badge">%92 Doğruluk</span>
+          </div>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="level-description" data-aos="fade-up">
+      <h3>📖 Seviye Tanımları</h3>
+      <div class="level-desc-grid">
+        <div class="level-desc-item">
+          <span class="level-tag a1">A1</span>
+          <span class="level-desc-text"
+            >Başlangıç - Temel kelimeler ve günlük ifadeler</span
+          >
+        </div>
+        <div class="level-desc-item">
+          <span class="level-tag a2">A2</span>
+          <span class="level-desc-text"
+            >Temel - Sık kullanılan kelimeler ve basit cümleler</span
+          >
+        </div>
+        <div class="level-desc-item">
+          <span class="level-tag b1">B1</span>
+          <span class="level-desc-text"
+            >Orta - Günlük konuları anlama ve ifade etme</span
+          >
+        </div>
+        <div class="level-desc-item">
+          <span class="level-tag b2">B2</span>
+          <span class="level-desc-text"
+            >Orta-İleri - Karmaşık konularda akıcı iletişim</span
+          >
+        </div>
+        <div class="level-desc-item">
+          <span class="level-tag c1">C1</span>
+          <span class="level-desc-text"
+            >İleri - Akademik ve profesyonel dil kullanımı</span
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function fillExample(word) {
+    document.getElementById("wordInput").value = word;
+    document.getElementById("predictForm").submit();
+  }
+</script>
+{% endblock %}

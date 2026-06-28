@@ -1,0 +1,5024 @@
+[
+  {
+    "kelime": "big",
+    "turkce": "büyük",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "small",
+    "turkce": "küçük",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "good",
+    "turkce": "iyi",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "bad",
+    "turkce": "kötü",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "happy",
+    "turkce": "mutlu",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "sad",
+    "turkce": "üzgün",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "new",
+    "turkce": "yeni",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "old",
+    "turkce": "eski",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "young",
+    "turkce": "genç",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "tall",
+    "turkce": "uzun (boy)",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "short",
+    "turkce": "kısa",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "long",
+    "turkce": "uzun",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "high",
+    "turkce": "yüksek",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "low",
+    "turkce": "düşük",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "wide",
+    "turkce": "geniş",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "narrow",
+    "turkce": "dar",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "deep",
+    "turkce": "derin",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "shallow",
+    "turkce": "sığ",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "clean",
+    "turkce": "temiz",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "dirty",
+    "turkce": "kirli",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "easy",
+    "turkce": "kolay",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "hard",
+    "turkce": "zor",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "soft",
+    "turkce": "yumuşak",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "heavy",
+    "turkce": "ağır",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "light",
+    "turkce": "hafif",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "fast",
+    "turkce": "hızlı",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "slow",
+    "turkce": "yavaş",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "hot",
+    "turkce": "sıcak",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "cold",
+    "turkce": "soğuk",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "warm",
+    "turkce": "ılık",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "cool",
+    "turkce": "serin",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "dry",
+    "turkce": "kuru",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "wet",
+    "turkce": "ıslak",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "sweet",
+    "turkce": "tatlı",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "sour",
+    "turkce": "ekşi",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "salty",
+    "turkce": "tuzlu",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "bitter",
+    "turkce": "acı",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "smooth",
+    "turkce": "pürüzsüz",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "rough",
+    "turkce": "pürüzlü",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "sharp",
+    "turkce": "keskin",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "dull",
+    "turkce": "mat",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "bright",
+    "turkce": "parlak",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "dark",
+    "turkce": "karanlık",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "loud",
+    "turkce": "yüksek sesli",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "quiet",
+    "turkce": "sessiz",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "full",
+    "turkce": "dolu",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "empty",
+    "turkce": "boş",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "open",
+    "turkce": "açık",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "closed",
+    "turkce": "kapalı",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "free",
+    "turkce": "özgür",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "kind",
+    "turkce": "nazik",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "polite",
+    "turkce": "kibar",
+    "tur": "Sıfat",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "very",
+    "turkce": "çok",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "too",
+    "turkce": "fazla",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "so",
+    "turkce": "bu kadar",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 2,
+    "hece_sayisi": 1
+  },
+  {
+    "kelime": "quite",
+    "turkce": "oldukça",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "pretty",
+    "turkce": "oldukça",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "really",
+    "turkce": "gerçekten",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "almost",
+    "turkce": "neredeyse",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "just",
+    "turkce": "sadece",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "only",
+    "turkce": "yalnızca",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "even",
+    "turkce": "hatta",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "well",
+    "turkce": "iyice",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "badly",
+    "turkce": "kötü bir şekilde",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "hard",
+    "turkce": "sıkıca",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "fast",
+    "turkce": "hızlıca",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "slowly",
+    "turkce": "yavaşça",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "quickly",
+    "turkce": "çabucak",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "carefully",
+    "turkce": "dikkatlice",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "loudly",
+    "turkce": "gürültülü bir şekilde",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "quietly",
+    "turkce": "sessizce",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "soon",
+    "turkce": "yakında",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "early",
+    "turkce": "erken",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "late",
+    "turkce": "geç",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "today",
+    "turkce": "bugün",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "yesterday",
+    "turkce": "dün",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "tomorrow",
+    "turkce": "yarın",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "now",
+    "turkce": "şimdi",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "then",
+    "turkce": "o zaman",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "always",
+    "turkce": "her zaman",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "never",
+    "turkce": "asla",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "sometimes",
+    "turkce": "bazen",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "often",
+    "turkce": "sık sık",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "usually",
+    "turkce": "genellikle",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "already",
+    "turkce": "zaten",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "yet",
+    "turkce": "henüz",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "still",
+    "turkce": "hala",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "ever",
+    "turkce": "hiç",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "also",
+    "turkce": "ayrıca",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "much",
+    "turkce": "çok",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "little",
+    "turkce": "az",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "enough",
+    "turkce": "yeterince",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "be",
+    "turkce": "olmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 2,
+    "hece_sayisi": 1
+  },
+  {
+    "kelime": "have",
+    "turkce": "sahip olmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "do",
+    "turkce": "yapmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 2,
+    "hece_sayisi": 1
+  },
+  {
+    "kelime": "make",
+    "turkce": "yapmak/üretmek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "say",
+    "turkce": "söylemek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "go",
+    "turkce": "gitmek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 2,
+    "hece_sayisi": 1
+  },
+  {
+    "kelime": "come",
+    "turkce": "gelmek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "see",
+    "turkce": "görmek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "get",
+    "turkce": "almak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "take",
+    "turkce": "almak/götürmek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "want",
+    "turkce": "istemek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "need",
+    "turkce": "ihtiyaç duymak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "know",
+    "turkce": "bilmek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "think",
+    "turkce": "düşünmek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "feel",
+    "turkce": "hissetmek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "use",
+    "turkce": "kullanmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "like",
+    "turkce": "beğenmek/hoşlanmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "love",
+    "turkce": "sevmek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "hate",
+    "turkce": "nefret etmek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "can",
+    "turkce": "-ebilmek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "will",
+    "turkce": "-ecek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "must",
+    "turkce": "zorunda olmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "should",
+    "turkce": "-meli",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "would",
+    "turkce": "-erdi",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "could",
+    "turkce": "-ebilirdi",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "may",
+    "turkce": "-ebilir",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "might",
+    "turkce": "-ebilir (olasılık)",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "try",
+    "turkce": "denemek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "ask",
+    "turkce": "sormak/istemek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "put",
+    "turkce": "koymak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "call",
+    "turkce": "aramak/çağırmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "tell",
+    "turkce": "söylemek/anlatmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "show",
+    "turkce": "göstermek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "keep",
+    "turkce": "tutmak/saklamak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "leave",
+    "turkce": "bırakmak/ayrılmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "let",
+    "turkce": "izin vermek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "start",
+    "turkce": "başlamak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "stop",
+    "turkce": "durmak/durdurmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "work",
+    "turkce": "çalışmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "play",
+    "turkce": "oynamak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "run",
+    "turkce": "koşmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "walk",
+    "turkce": "yürümek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "talk",
+    "turkce": "konuşmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "listen",
+    "turkce": "dinlemek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "read",
+    "turkce": "okumak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "write",
+    "turkce": "yazmak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "eat",
+    "turkce": "yemek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 3,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "drink",
+    "turkce": "içmek",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "sleep",
+    "turkce": "uyumak",
+    "tur": "Fiil",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "beautiful",
+    "turkce": "güzel",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "handsome",
+    "turkce": "yakışıklı",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "ugly",
+    "turkce": "çirkin",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "rude",
+    "turkce": "kaba",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "clever",
+    "turkce": "zeki",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "wise",
+    "turkce": "bilge",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "brave",
+    "turkce": "cesur",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "proud",
+    "turkce": "gururlu",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "humble",
+    "turkce": "mütevazi",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "generous",
+    "turkce": "cömert",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "selfish",
+    "turkce": "bencil",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "honest",
+    "turkce": "dürüst",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "loyal",
+    "turkce": "sadık",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "responsible",
+    "turkce": "sorumlu",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "patient",
+    "turkce": "sabırlı",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "impatient",
+    "turkce": "sabırsız",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "sensitive",
+    "turkce": "hassas",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "calm",
+    "turkce": "sakin",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "nervous",
+    "turkce": "sinirli/gergin",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "relaxed",
+    "turkce": "rahat",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "pleased",
+    "turkce": "memnun",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "angry",
+    "turkce": "kızgın",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "worried",
+    "turkce": "endişeli",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "excited",
+    "turkce": "heyecanlı",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "afraid",
+    "turkce": "korkmuş",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "surprised",
+    "turkce": "şaşırmış",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "tired",
+    "turkce": "yorgun",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "sleepy",
+    "turkce": "uykulu",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "hungry",
+    "turkce": "aç",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "thirsty",
+    "turkce": "susuz",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "curious",
+    "turkce": "meraklı",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "interested",
+    "turkce": "ilgili",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "bored",
+    "turkce": "sıkılmış",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "confused",
+    "turkce": "şaşkın",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "embarrassed",
+    "turkce": "utanmış",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "friendly",
+    "turkce": "arkadaşça",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "helpful",
+    "turkce": "yardımsever",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "important",
+    "turkce": "önemli",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "beautifully",
+    "turkce": "güzelce",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "carefully",
+    "turkce": "dikkatlice",
+    "tur": "Zarf",
+    "seviye": "A1",
+    "seviye_kod": 0,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "easily",
+    "turkce": "kolayca",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "freely",
+    "turkce": "özgürce",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "gently",
+    "turkce": "nazikçe",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "happily",
+    "turkce": "mutlulukla",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "honestly",
+    "turkce": "dürüstçe",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "kindly",
+    "turkce": "kibarca",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "neatly",
+    "turkce": "düzgünce",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "patiently",
+    "turkce": "sabırla",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "safely",
+    "turkce": "güvenle",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "smoothly",
+    "turkce": "pürüzsüzce",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "softly",
+    "turkce": "yumuşakça",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "strongly",
+    "turkce": "kuvvetle",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "suddenly",
+    "turkce": "aniden",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "sweetly",
+    "turkce": "tatlıca",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "tightly",
+    "turkce": "sıkıca",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "truly",
+    "turkce": "gerçekten",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "warmly",
+    "turkce": "sıcakça",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "weakly",
+    "turkce": "zayıfça",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "wisely",
+    "turkce": "bilgece",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "wrongly",
+    "turkce": "yanlışça",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "rarely",
+    "turkce": "nadiren",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "hardly",
+    "turkce": "neredeyse hiç",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "frequently",
+    "turkce": "sıkça",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accept",
+    "turkce": "kabul etmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "achieve",
+    "turkce": "başarmak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "admit",
+    "turkce": "itiraf etmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "advise",
+    "turkce": "tavsiye etmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "agree",
+    "turkce": "kabul etmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "allow",
+    "turkce": "izin vermek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "apologize",
+    "turkce": "özür dilemek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "appear",
+    "turkce": "görünmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "apply",
+    "turkce": "başvurmak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "argue",
+    "turkce": "tartışmak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "avoid",
+    "turkce": "kaçınmak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "believe",
+    "turkce": "inanmak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "blame",
+    "turkce": "suçlamak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "borrow",
+    "turkce": "ödünç almak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "breathe",
+    "turkce": "nefes almak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "build",
+    "turkce": "inşa etmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "burn",
+    "turkce": "yanmak/yakmak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "calculate",
+    "turkce": "hesaplamak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "cancel",
+    "turkce": "iptal etmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "capture",
+    "turkce": "yakalamak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "celebrate",
+    "turkce": "kutlamak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "change",
+    "turkce": "değişmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "choose",
+    "turkce": "seçmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "claim",
+    "turkce": "iddia etmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "collect",
+    "turkce": "toplamak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "compare",
+    "turkce": "karşılaştırmak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "compete",
+    "turkce": "yarışmak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "complain",
+    "turkce": "şikayet etmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "complete",
+    "turkce": "tamamlamak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "confuse",
+    "turkce": "şaşırtmak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "connect",
+    "turkce": "bağlamak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "consider",
+    "turkce": "değerlendirmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "continue",
+    "turkce": "devam etmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "control",
+    "turkce": "kontrol etmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "convince",
+    "turkce": "ikna etmek",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "ambitious",
+    "turkce": "hırslı",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "aggressive",
+    "turkce": "saldırgan",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "anxious",
+    "turkce": "endişeli",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "arrogant",
+    "turkce": "kibirli",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "assertive",
+    "turkce": "iddialı",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "cautious",
+    "turkce": "temkinli",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "confident",
+    "turkce": "kendinden emin",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "considerate",
+    "turkce": "düşünceli",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "creative",
+    "turkce": "yaratıcı",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "critical",
+    "turkce": "eleştirel",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "decisive",
+    "turkce": "kararlı",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "determined",
+    "turkce": "kararlı",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "eager",
+    "turkce": "istekli",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "efficient",
+    "turkce": "verimli",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "enthusiastic",
+    "turkce": "hevesli",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "flexible",
+    "turkce": "esnek",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "frustrated",
+    "turkce": "hayal kırıklığına uğramış",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "insecure",
+    "turkce": "güvensiz",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "intelligent",
+    "turkce": "zeki",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "independent",
+    "turkce": "bağımsız",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "jealous",
+    "turkce": "kıskanç",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "lazy",
+    "turkce": "tembel",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "logical",
+    "turkce": "mantıklı",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "mature",
+    "turkce": "olgun",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "modest",
+    "turkce": "mütevazi",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "naive",
+    "turkce": "saf",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "objective",
+    "turkce": "nesnel",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "optimistic",
+    "turkce": "iyimser",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "pessimistic",
+    "turkce": "kötümser",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "practical",
+    "turkce": "pratik",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "reliable",
+    "turkce": "güvenilir",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "resourceful",
+    "turkce": "becerikli",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "sensible",
+    "turkce": "makul",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "sincere",
+    "turkce": "içten",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "stubborn",
+    "turkce": "inatçı",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "tolerant",
+    "turkce": "hoşgörülü",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "trustworthy",
+    "turkce": "güvenilir",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "versatile",
+    "turkce": "çok yönlü",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "vulnerable",
+    "turkce": "kırılgan",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "well-behaved",
+    "turkce": "terbiyeli",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "well-known",
+    "turkce": "ünlü",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "wise",
+    "turkce": "bilge",
+    "tur": "Sıfat",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 4,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "witty",
+    "turkce": "nükteli",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "actually",
+    "turkce": "aslında",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "basically",
+    "turkce": "temelde",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "certainly",
+    "turkce": "kesinlikle",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "clearly",
+    "turkce": "açıkça",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "completely",
+    "turkce": "tamamen",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "constantly",
+    "turkce": "sürekli",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "deliberately",
+    "turkce": "kasıtlı olarak",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "directly",
+    "turkce": "doğrudan",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "effectively",
+    "turkce": "etkili bir şekilde",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "entirely",
+    "turkce": "tamamen",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "especially",
+    "turkce": "özellikle",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "eventually",
+    "turkce": "sonunda",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "exactly",
+    "turkce": "tam olarak",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "extremely",
+    "turkce": "aşırı derecede",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "finally",
+    "turkce": "son olarak",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "generally",
+    "turkce": "genellikle",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "gradually",
+    "turkce": "yavaş yavaş",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "immediately",
+    "turkce": "hemen",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "increasingly",
+    "turkce": "giderek",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "initially",
+    "turkce": "başlangıçta",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "largely",
+    "turkce": "büyük ölçüde",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "mainly",
+    "turkce": "çoğunlukla",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "naturally",
+    "turkce": "doğal olarak",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "necessarily",
+    "turkce": "zorunlu olarak",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "normally",
+    "turkce": "normalde",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "obviously",
+    "turkce": "açıkçası",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "occasionally",
+    "turkce": "ara sıra",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "particularly",
+    "turkce": "özellikle",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "perfectly",
+    "turkce": "mükemmel bir şekilde",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "possibly",
+    "turkce": "muhtemelen",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "precisely",
+    "turkce": "tam olarak",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "primarily",
+    "turkce": "öncelikle",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "probably",
+    "turkce": "muhtemelen",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "properly",
+    "turkce": "düzgün bir şekilde",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "reasonably",
+    "turkce": "makul bir şekilde",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "regularly",
+    "turkce": "düzenli olarak",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "relatively",
+    "turkce": "nispeten",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "repeatedly",
+    "turkce": "tekrar tekrar",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "simply",
+    "turkce": "basitçe",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "slightly",
+    "turkce": "biraz",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "specifically",
+    "turkce": "özellikle",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "strongly",
+    "turkce": "kuvvetle",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "suddenly",
+    "turkce": "aniden",
+    "tur": "Zarf",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "totally",
+    "turkce": "tamamen",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "ultimately",
+    "turkce": "sonuç olarak",
+    "tur": "Zarf",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "abandon",
+    "turkce": "terk etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "absorb",
+    "turkce": "emmek/özümsemek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "accelerate",
+    "turkce": "hızlandırmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accommodate",
+    "turkce": "barındırmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accompany",
+    "turkce": "eşlik etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accomplish",
+    "turkce": "başarmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accumulate",
+    "turkce": "biriktirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "acknowledge",
+    "turkce": "kabul etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "acquire",
+    "turkce": "edinmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "adapt",
+    "turkce": "uyarlamak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "adjust",
+    "turkce": "ayarlamak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "administer",
+    "turkce": "yönetmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "adopt",
+    "turkce": "benimsemek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "advance",
+    "turkce": "ilerlemek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "advertise",
+    "turkce": "reklam yapmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "affect",
+    "turkce": "etkilemek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "allocate",
+    "turkce": "tahsis etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "alter",
+    "turkce": "değiştirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "amplify",
+    "turkce": "güçlendirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "analyze",
+    "turkce": "analiz etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "announce",
+    "turkce": "duyurmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "anticipate",
+    "turkce": "tahmin etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "appreciate",
+    "turkce": "takdir etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "approach",
+    "turkce": "yaklaşmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "assemble",
+    "turkce": "toplamak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "assess",
+    "turkce": "değerlendirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "assign",
+    "turkce": "atamak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "assist",
+    "turkce": "yardım etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "assume",
+    "turkce": "varsaymak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "attain",
+    "turkce": "ulaşmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "attempt",
+    "turkce": "girişmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "attract",
+    "turkce": "çekmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "authorize",
+    "turkce": "yetkilendirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accommodating",
+    "turkce": "uyumlu",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "accountable",
+    "turkce": "sorumlu",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accustomed",
+    "turkce": "alışkın",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "adequate",
+    "turkce": "yeterli",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "alternative",
+    "turkce": "alternatif",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "apparent",
+    "turkce": "belirgin",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "arbitrary",
+    "turkce": "keyfi",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "artificial",
+    "turkce": "yapay",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "audible",
+    "turkce": "işitilebilir",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "authentic",
+    "turkce": "özgün",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "beneficial",
+    "turkce": "faydalı",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "capable",
+    "turkce": "yetenekli",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "characteristic",
+    "turkce": "karakteristik",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 14,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "coherent",
+    "turkce": "tutarlı",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "collective",
+    "turkce": "kolektif",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "compatible",
+    "turkce": "uyumlu",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "competitive",
+    "turkce": "rekabetçi",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "comprehensive",
+    "turkce": "kapsamlı",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "conscious",
+    "turkce": "bilinçli",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "consecutive",
+    "turkce": "ardışık",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "considerable",
+    "turkce": "önemli",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "consistent",
+    "turkce": "tutarlı",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "controversial",
+    "turkce": "tartışmalı",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "conventional",
+    "turkce": "geleneksel",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "convincing",
+    "turkce": "ikna edici",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "cumulative",
+    "turkce": "kümülatif",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "decisive",
+    "turkce": "kesin",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "definite",
+    "turkce": "kesin",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "delicate",
+    "turkce": "hassas",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "determined",
+    "turkce": "kararlı",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "diplomatic",
+    "turkce": "diplomatik",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "distinct",
+    "turkce": "belirgin",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "diverse",
+    "turkce": "çeşitli",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "dominant",
+    "turkce": "baskın",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "dramatic",
+    "turkce": "dramatik",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "dynamic",
+    "turkce": "dinamik",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "efficient",
+    "turkce": "verimli",
+    "tur": "Sıfat",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "elaborate",
+    "turkce": "ayrıntılı",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accordingly",
+    "turkce": "buna göre",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "adequately",
+    "turkce": "yeterince",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "adversely",
+    "turkce": "olumsuz bir şekilde",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "apparently",
+    "turkce": "görünüşe göre",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "approximately",
+    "turkce": "yaklaşık olarak",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "automatically",
+    "turkce": "otomatik olarak",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "briefly",
+    "turkce": "kısaca",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "casually",
+    "turkce": "rahatça",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "cautiously",
+    "turkce": "temkinli bir şekilde",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "closely",
+    "turkce": "yakından",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "commonly",
+    "turkce": "yaygın olarak",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "consciously",
+    "turkce": "bilinçli olarak",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "consequently",
+    "turkce": "sonuç olarak",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "continuously",
+    "turkce": "sürekli olarak",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "conversely",
+    "turkce": "aksine",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "critically",
+    "turkce": "eleştirel bir şekilde",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "cunningly",
+    "turkce": "kurnazca",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "curiously",
+    "turkce": "merakla",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "desperately",
+    "turkce": "umutsuzca",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "differently",
+    "turkce": "farklı bir şekilde",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "elsewhere",
+    "turkce": "başka bir yerde",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "enormously",
+    "turkce": "muazzam bir şekilde",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accompany",
+    "turkce": "eşlik etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accumulate",
+    "turkce": "biriktirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "acquire",
+    "turkce": "edinmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "adapt",
+    "turkce": "uyarlamak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "adjust",
+    "turkce": "ayarlamak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "administer",
+    "turkce": "yönetmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "advocate",
+    "turkce": "savunmak",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "affect",
+    "turkce": "etkilemek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "aggregate",
+    "turkce": "toplamak",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "alienate",
+    "turkce": "yabancılaştırmak",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "allocate",
+    "turkce": "tahsis etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "amend",
+    "turkce": "düzeltmek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "appraise",
+    "turkce": "değerlendirmek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "ascertain",
+    "turkce": "belirlemek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "assess",
+    "turkce": "değerlendirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "assume",
+    "turkce": "varsaymak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "attain",
+    "turkce": "ulaşmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "authorize",
+    "turkce": "yetkilendirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "balance",
+    "turkce": "dengelemek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "bargain",
+    "turkce": "pazarlık etmek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "benefit",
+    "turkce": "yararlanmak",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "brief",
+    "turkce": "özetlemek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "broaden",
+    "turkce": "genişletmek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "capture",
+    "turkce": "yakalamak",
+    "tur": "Fiil",
+    "seviye": "A2",
+    "seviye_kod": 1,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "categorize",
+    "turkce": "kategorize etmek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "clarify",
+    "turkce": "açıklığa kavuşturmak",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "coincide",
+    "turkce": "çakışmak",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "collapse",
+    "turkce": "çökmek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "comment",
+    "turkce": "yorum yapmak",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "commute",
+    "turkce": "gidip gelmek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "compile",
+    "turkce": "derlemek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "conceive",
+    "turkce": "tasarlamak",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "concentrate",
+    "turkce": "konsantre olmak",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "conclude",
+    "turkce": "sonuçlandırmak",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "conduct",
+    "turkce": "yürütmek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "abbreviated",
+    "turkce": "kısaltılmış",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "abstract",
+    "turkce": "soyut",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "academic",
+    "turkce": "akademik",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "accessible",
+    "turkce": "erişilebilir",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "acclaimed",
+    "turkce": "beğenilmiş",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accomplished",
+    "turkce": "başarılı",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "accountable",
+    "turkce": "sorumlu",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "adaptive",
+    "turkce": "uyarlanabilir",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "adept",
+    "turkce": "usta",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "adverse",
+    "turkce": "olumsuz",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "aesthetic",
+    "turkce": "estetik",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "affluent",
+    "turkce": "varlıklı",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "ambiguous",
+    "turkce": "belirsiz",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "analogous",
+    "turkce": "benzer",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "apprehensive",
+    "turkce": "kaygılı",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "articulate",
+    "turkce": "düzgün konuşan",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "authenticated",
+    "turkce": "doğrulanmış",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "autonomous",
+    "turkce": "özerk",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "benevolent",
+    "turkce": "hayırsever",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "charismatic",
+    "turkce": "karizmatik",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "coherent",
+    "turkce": "tutarlı",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "collaborative",
+    "turkce": "işbirlikçi",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "compassionate",
+    "turkce": "şefkatli",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "compatible",
+    "turkce": "uyumlu",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "competent",
+    "turkce": "yetenekli",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "complacent",
+    "turkce": "kayıtsız",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "comprehensive",
+    "turkce": "kapsamlı",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "compulsory",
+    "turkce": "zorunlu",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "conceivable",
+    "turkce": "düşünülebilir",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "confidential",
+    "turkce": "gizli",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "conservative",
+    "turkce": "muhafazakar",
+    "tur": "Sıfat",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "consistent",
+    "turkce": "tutarlı",
+    "tur": "Sıfat",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accordingly",
+    "turkce": "buna göre",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accountably",
+    "turkce": "sorumlu bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "adaptively",
+    "turkce": "uyarlanabilir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "adequately",
+    "turkce": "yeterince",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "adversely",
+    "turkce": "olumsuz şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "aesthetically",
+    "turkce": "estetik açıdan",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "allegedly",
+    "turkce": "iddiaya göre",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "alternatively",
+    "turkce": "alternatif olarak",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "ambiguously",
+    "turkce": "belirsiz bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "analogously",
+    "turkce": "benzer şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "apparently",
+    "turkce": "görünüşe göre",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "appropriately",
+    "turkce": "uygun bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "approximately",
+    "turkce": "yaklaşık olarak",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "authoritatively",
+    "turkce": "otoriter bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 15,
+    "hece_sayisi": 6
+  },
+  {
+    "kelime": "authentically",
+    "turkce": "özgün bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "automatically",
+    "turkce": "otomatik olarak",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "beneficially",
+    "turkce": "faydalı bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "broadly",
+    "turkce": "geniş çapta",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "chronologically",
+    "turkce": "kronolojik olarak",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 15,
+    "hece_sayisi": 6
+  },
+  {
+    "kelime": "circumstantially",
+    "turkce": "dolaylı olarak",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 16,
+    "hece_sayisi": 6
+  },
+  {
+    "kelime": "coherently",
+    "turkce": "tutarlı bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "collaboratively",
+    "turkce": "işbirliği içinde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 15,
+    "hece_sayisi": 6
+  },
+  {
+    "kelime": "collectively",
+    "turkce": "kolektif olarak",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "competently",
+    "turkce": "yeterli bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "comprehensively",
+    "turkce": "kapsamlı bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 15,
+    "hece_sayisi": 6
+  },
+  {
+    "kelime": "conclusively",
+    "turkce": "kesin olarak",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "concurrently",
+    "turkce": "eş zamanlı olarak",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "confidently",
+    "turkce": "kendinden emin bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "consecutively",
+    "turkce": "ardışık olarak",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "consistently",
+    "turkce": "tutarlı bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "conspicuously",
+    "turkce": "göze çarpan bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 13,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "constructively",
+    "turkce": "yapıcı bir şekilde",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 14,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "contemporarily",
+    "turkce": "çağdaş olarak",
+    "tur": "Zarf",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 14,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "continuously",
+    "turkce": "sürekli olarak",
+    "tur": "Zarf",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 12,
+    "hece_sayisi": 5
+  },
+  {
+    "kelime": "abbreviate",
+    "turkce": "kısaltmak",
+    "tur": "Fiil",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "absorb",
+    "turkce": "emmek",
+    "tur": "Fiil",
+    "seviye": "C1",
+    "seviye_kod": 4,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "accelerate",
+    "turkce": "hızlandırmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accommodate",
+    "turkce": "barındırmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accompany",
+    "turkce": "eşlik etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accomplish",
+    "turkce": "başarmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "accumulate",
+    "turkce": "biriktirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "acknowledge",
+    "turkce": "kabul etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 11,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "acquire",
+    "turkce": "edinmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "adapt",
+    "turkce": "uyarlamak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "adjust",
+    "turkce": "ayarlamak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "administer",
+    "turkce": "yönetmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "adopt",
+    "turkce": "benimsemek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "advance",
+    "turkce": "ilerlemek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "advertise",
+    "turkce": "reklam yapmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "affect",
+    "turkce": "etkilemek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "allocate",
+    "turkce": "tahsis etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "alter",
+    "turkce": "değiştirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 5,
+    "hece_sayisi": 2
+  },
+  {
+    "kelime": "amplify",
+    "turkce": "güçlendirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "analyze",
+    "turkce": "analiz etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "announce",
+    "turkce": "duyurmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "anticipate",
+    "turkce": "tahmin etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "appreciate",
+    "turkce": "takdir etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 10,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "approach",
+    "turkce": "yaklaşmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "assemble",
+    "turkce": "toplamak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 8,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "assess",
+    "turkce": "değerlendirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "assign",
+    "turkce": "atamak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "assist",
+    "turkce": "yardım etmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "assume",
+    "turkce": "varsaymak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "attain",
+    "turkce": "ulaşmak",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 6,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "attempt",
+    "turkce": "girişmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "attract",
+    "turkce": "çekmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "authorize",
+    "turkce": "yetkilendirmek",
+    "tur": "Fiil",
+    "seviye": "B1",
+    "seviye_kod": 2,
+    "uzunluk": 9,
+    "hece_sayisi": 4
+  },
+  {
+    "kelime": "balance",
+    "turkce": "dengelemek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "bargain",
+    "turkce": "pazarlık etmek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "benefit",
+    "turkce": "yararlanmak",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  },
+  {
+    "kelime": "broaden",
+    "turkce": "genişletmek",
+    "tur": "Fiil",
+    "seviye": "B2",
+    "seviye_kod": 3,
+    "uzunluk": 7,
+    "hece_sayisi": 3
+  }
+]

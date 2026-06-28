@@ -1,0 +1,559 @@
+kelime,turkce,tur,seviye,seviye_kod,uzunluk,hece_sayisi
+big,büyük,Sıfat,A1,0,3,2
+small,küçük,Sıfat,A1,0,5,2
+good,iyi,Sıfat,A1,0,4,2
+bad,kötü,Sıfat,A1,0,3,2
+happy,mutlu,Sıfat,A1,0,5,2
+sad,üzgün,Sıfat,A1,0,3,2
+new,yeni,Sıfat,A1,0,3,2
+old,eski,Sıfat,A1,0,3,2
+young,genç,Sıfat,A1,0,5,2
+tall,uzun (boy),Sıfat,A1,0,4,2
+short,kısa,Sıfat,A1,0,5,2
+long,uzun,Sıfat,A1,0,4,2
+high,yüksek,Sıfat,A1,0,4,2
+low,düşük,Sıfat,A1,0,3,2
+wide,geniş,Sıfat,A1,0,4,2
+narrow,dar,Sıfat,A1,0,6,3
+deep,derin,Sıfat,A1,0,4,2
+shallow,sığ,Sıfat,A1,0,7,3
+clean,temiz,Sıfat,A1,0,5,2
+dirty,kirli,Sıfat,A1,0,5,2
+easy,kolay,Sıfat,A1,0,4,2
+hard,zor,Sıfat,A1,0,4,2
+soft,yumuşak,Sıfat,A1,0,4,2
+heavy,ağır,Sıfat,A1,0,5,2
+light,hafif,Sıfat,A1,0,5,2
+fast,hızlı,Sıfat,A1,0,4,2
+slow,yavaş,Sıfat,A1,0,4,2
+hot,sıcak,Sıfat,A1,0,3,2
+cold,soğuk,Sıfat,A1,0,4,2
+warm,ılık,Sıfat,A1,0,4,2
+cool,serin,Sıfat,A1,0,4,2
+dry,kuru,Sıfat,A1,0,3,2
+wet,ıslak,Sıfat,A1,0,3,2
+sweet,tatlı,Sıfat,A1,0,5,2
+sour,ekşi,Sıfat,A1,0,4,2
+salty,tuzlu,Sıfat,A1,0,5,2
+bitter,acı,Sıfat,A1,0,6,3
+smooth,pürüzsüz,Sıfat,A1,0,6,3
+rough,pürüzlü,Sıfat,A1,0,5,2
+sharp,keskin,Sıfat,A1,0,5,2
+dull,mat,Sıfat,A1,0,4,2
+bright,parlak,Sıfat,A1,0,6,3
+dark,karanlık,Sıfat,A1,0,4,2
+loud,yüksek sesli,Sıfat,A1,0,4,2
+quiet,sessiz,Sıfat,A1,0,5,2
+full,dolu,Sıfat,A1,0,4,2
+empty,boş,Sıfat,A1,0,5,2
+open,açık,Sıfat,A1,0,4,2
+closed,kapalı,Sıfat,A1,0,6,3
+free,özgür,Sıfat,A1,0,4,2
+kind,nazik,Sıfat,A1,0,4,2
+polite,kibar,Sıfat,A1,0,6,3
+very,çok,Zarf,A1,0,4,2
+too,fazla,Zarf,A1,0,3,2
+so,bu kadar,Zarf,A1,0,2,1
+quite,oldukça,Zarf,A1,0,5,2
+pretty,oldukça,Zarf,A1,0,6,3
+really,gerçekten,Zarf,A1,0,6,3
+almost,neredeyse,Zarf,A1,0,6,3
+just,sadece,Zarf,A1,0,4,2
+only,yalnızca,Zarf,A1,0,4,2
+even,hatta,Zarf,A1,0,4,2
+well,iyice,Zarf,A1,0,4,2
+badly,kötü bir şekilde,Zarf,A1,0,5,2
+hard,sıkıca,Zarf,A1,0,4,2
+fast,hızlıca,Zarf,A1,0,4,2
+slowly,yavaşça,Zarf,A1,0,6,3
+quickly,çabucak,Zarf,A1,0,7,3
+carefully,dikkatlice,Zarf,A1,0,9,4
+loudly,gürültülü bir şekilde,Zarf,A1,0,6,3
+quietly,sessizce,Zarf,A1,0,7,3
+soon,yakında,Zarf,A1,0,4,2
+early,erken,Zarf,A1,0,5,2
+late,geç,Zarf,A1,0,4,2
+today,bugün,Zarf,A1,0,5,2
+yesterday,dün,Zarf,A1,0,9,4
+tomorrow,yarın,Zarf,A1,0,8,3
+now,şimdi,Zarf,A1,0,3,2
+then,o zaman,Zarf,A1,0,4,2
+always,her zaman,Zarf,A1,0,6,3
+never,asla,Zarf,A1,0,5,2
+sometimes,bazen,Zarf,A1,0,9,4
+often,sık sık,Zarf,A1,0,5,2
+usually,genellikle,Zarf,A1,0,7,3
+already,zaten,Zarf,A1,0,7,3
+yet,henüz,Zarf,A1,0,3,2
+still,hala,Zarf,A1,0,5,2
+ever,hiç,Zarf,A1,0,4,2
+also,ayrıca,Zarf,A1,0,4,2
+much,çok,Zarf,A1,0,4,2
+little,az,Zarf,A1,0,6,3
+enough,yeterince,Zarf,A1,0,6,3
+be,olmak,Fiil,A1,0,2,1
+have,sahip olmak,Fiil,A1,0,4,2
+do,yapmak,Fiil,A1,0,2,1
+make,yapmak/üretmek,Fiil,A1,0,4,2
+say,söylemek,Fiil,A1,0,3,2
+go,gitmek,Fiil,A1,0,2,1
+come,gelmek,Fiil,A1,0,4,2
+see,görmek,Fiil,A1,0,3,2
+get,almak,Fiil,A1,0,3,2
+take,almak/götürmek,Fiil,A1,0,4,2
+want,istemek,Fiil,A1,0,4,2
+need,ihtiyaç duymak,Fiil,A1,0,4,2
+know,bilmek,Fiil,A1,0,4,2
+think,düşünmek,Fiil,A1,0,5,2
+feel,hissetmek,Fiil,A1,0,4,2
+use,kullanmak,Fiil,A1,0,3,2
+like,beğenmek/hoşlanmak,Fiil,A1,0,4,2
+love,sevmek,Fiil,A1,0,4,2
+hate,nefret etmek,Fiil,A1,0,4,2
+can,-ebilmek,Fiil,A1,0,3,2
+will,-ecek,Fiil,A1,0,4,2
+must,zorunda olmak,Fiil,A1,0,4,2
+should,-meli,Fiil,A1,0,6,3
+would,-erdi,Fiil,A1,0,5,2
+could,-ebilirdi,Fiil,A1,0,5,2
+may,-ebilir,Fiil,A1,0,3,2
+might,-ebilir (olasılık),Fiil,A1,0,5,2
+try,denemek,Fiil,A1,0,3,2
+ask,sormak/istemek,Fiil,A1,0,3,2
+put,koymak,Fiil,A1,0,3,2
+call,aramak/çağırmak,Fiil,A1,0,4,2
+tell,söylemek/anlatmak,Fiil,A1,0,4,2
+show,göstermek,Fiil,A1,0,4,2
+keep,tutmak/saklamak,Fiil,A1,0,4,2
+leave,bırakmak/ayrılmak,Fiil,A1,0,5,2
+let,izin vermek,Fiil,A1,0,3,2
+start,başlamak,Fiil,A1,0,5,2
+stop,durmak/durdurmak,Fiil,A1,0,4,2
+work,çalışmak,Fiil,A1,0,4,2
+play,oynamak,Fiil,A1,0,4,2
+run,koşmak,Fiil,A1,0,3,2
+walk,yürümek,Fiil,A1,0,4,2
+talk,konuşmak,Fiil,A1,0,4,2
+listen,dinlemek,Fiil,A1,0,6,3
+read,okumak,Fiil,A1,0,4,2
+write,yazmak,Fiil,A1,0,5,2
+eat,yemek,Fiil,A1,0,3,2
+drink,içmek,Fiil,A1,0,5,2
+sleep,uyumak,Fiil,A1,0,5,2
+beautiful,güzel,Sıfat,A2,1,9,4
+handsome,yakışıklı,Sıfat,A2,1,8,3
+ugly,çirkin,Sıfat,A2,1,4,2
+rude,kaba,Sıfat,A2,1,4,2
+clever,zeki,Sıfat,A2,1,6,3
+wise,bilge,Sıfat,A2,1,4,2
+brave,cesur,Sıfat,A2,1,5,2
+proud,gururlu,Sıfat,A2,1,5,2
+humble,mütevazi,Sıfat,A2,1,6,3
+generous,cömert,Sıfat,A2,1,8,3
+selfish,bencil,Sıfat,A2,1,7,3
+honest,dürüst,Sıfat,A2,1,6,3
+loyal,sadık,Sıfat,A2,1,5,2
+responsible,sorumlu,Sıfat,A2,1,11,4
+patient,sabırlı,Sıfat,A2,1,7,3
+impatient,sabırsız,Sıfat,A2,1,9,4
+sensitive,hassas,Sıfat,A2,1,9,4
+calm,sakin,Sıfat,A2,1,4,2
+nervous,sinirli/gergin,Sıfat,A2,1,7,3
+relaxed,rahat,Sıfat,A2,1,7,3
+pleased,memnun,Sıfat,A2,1,7,3
+angry,kızgın,Sıfat,A2,1,5,2
+worried,endişeli,Sıfat,A2,1,7,3
+excited,heyecanlı,Sıfat,A2,1,7,3
+afraid,korkmuş,Sıfat,A2,1,6,3
+surprised,şaşırmış,Sıfat,A2,1,9,4
+tired,yorgun,Sıfat,A2,1,5,2
+sleepy,uykulu,Sıfat,A2,1,6,3
+hungry,aç,Sıfat,A2,1,6,3
+thirsty,susuz,Sıfat,A2,1,7,3
+curious,meraklı,Sıfat,A2,1,7,3
+interested,ilgili,Sıfat,A2,1,10,4
+bored,sıkılmış,Sıfat,A2,1,5,2
+confused,şaşkın,Sıfat,A2,1,8,3
+embarrassed,utanmış,Sıfat,A2,1,11,4
+friendly,arkadaşça,Sıfat,A2,1,8,3
+helpful,yardımsever,Sıfat,A2,1,7,3
+important,önemli,Sıfat,A2,1,9,4
+beautifully,güzelce,Zarf,A2,1,11,4
+carefully,dikkatlice,Zarf,A1,0,9,4
+easily,kolayca,Zarf,A2,1,6,3
+freely,özgürce,Zarf,A2,1,6,3
+gently,nazikçe,Zarf,A2,1,6,3
+happily,mutlulukla,Zarf,A2,1,7,3
+honestly,dürüstçe,Zarf,A2,1,8,3
+kindly,kibarca,Zarf,A2,1,6,3
+neatly,düzgünce,Zarf,A2,1,6,3
+patiently,sabırla,Zarf,A2,1,9,4
+safely,güvenle,Zarf,A2,1,6,3
+smoothly,pürüzsüzce,Zarf,A2,1,8,3
+softly,yumuşakça,Zarf,A2,1,6,3
+strongly,kuvvetle,Zarf,A2,1,8,3
+suddenly,aniden,Zarf,A2,1,8,3
+sweetly,tatlıca,Zarf,A2,1,7,3
+tightly,sıkıca,Zarf,A2,1,7,3
+truly,gerçekten,Zarf,A2,1,5,2
+warmly,sıcakça,Zarf,A2,1,6,3
+weakly,zayıfça,Zarf,A2,1,6,3
+wisely,bilgece,Zarf,A2,1,6,3
+wrongly,yanlışça,Zarf,A2,1,7,3
+rarely,nadiren,Zarf,A2,1,6,3
+hardly,neredeyse hiç,Zarf,A2,1,6,3
+frequently,sıkça,Zarf,A2,1,10,4
+accept,kabul etmek,Fiil,A2,1,6,3
+achieve,başarmak,Fiil,A2,1,7,3
+admit,itiraf etmek,Fiil,A2,1,5,2
+advise,tavsiye etmek,Fiil,A2,1,6,3
+agree,kabul etmek,Fiil,A2,1,5,2
+allow,izin vermek,Fiil,A2,1,5,2
+apologize,özür dilemek,Fiil,A2,1,9,4
+appear,görünmek,Fiil,A2,1,6,3
+apply,başvurmak,Fiil,A2,1,5,2
+argue,tartışmak,Fiil,A2,1,5,2
+avoid,kaçınmak,Fiil,A2,1,5,2
+believe,inanmak,Fiil,A2,1,7,3
+blame,suçlamak,Fiil,A2,1,5,2
+borrow,ödünç almak,Fiil,A2,1,6,3
+breathe,nefes almak,Fiil,A2,1,7,3
+build,inşa etmek,Fiil,A2,1,5,2
+burn,yanmak/yakmak,Fiil,A2,1,4,2
+calculate,hesaplamak,Fiil,A2,1,9,4
+cancel,iptal etmek,Fiil,A2,1,6,3
+capture,yakalamak,Fiil,A2,1,7,3
+celebrate,kutlamak,Fiil,A2,1,9,4
+change,değişmek,Fiil,A2,1,6,3
+choose,seçmek,Fiil,A2,1,6,3
+claim,iddia etmek,Fiil,A2,1,5,2
+collect,toplamak,Fiil,A2,1,7,3
+compare,karşılaştırmak,Fiil,A2,1,7,3
+compete,yarışmak,Fiil,A2,1,7,3
+complain,şikayet etmek,Fiil,A2,1,8,3
+complete,tamamlamak,Fiil,A2,1,8,3
+confuse,şaşırtmak,Fiil,A2,1,7,3
+connect,bağlamak,Fiil,A2,1,7,3
+consider,değerlendirmek,Fiil,A2,1,8,3
+continue,devam etmek,Fiil,A2,1,8,3
+control,kontrol etmek,Fiil,A2,1,7,3
+convince,ikna etmek,Fiil,A2,1,8,3
+ambitious,hırslı,Sıfat,B1,2,9,4
+aggressive,saldırgan,Sıfat,B1,2,10,4
+anxious,endişeli,Sıfat,B1,2,7,3
+arrogant,kibirli,Sıfat,B1,2,8,3
+assertive,iddialı,Sıfat,B1,2,9,4
+cautious,temkinli,Sıfat,B1,2,8,3
+confident,kendinden emin,Sıfat,B1,2,9,4
+considerate,düşünceli,Sıfat,B1,2,11,4
+creative,yaratıcı,Sıfat,B1,2,8,3
+critical,eleştirel,Sıfat,B1,2,8,3
+decisive,kararlı,Sıfat,B1,2,8,3
+determined,kararlı,Sıfat,B1,2,10,4
+eager,istekli,Sıfat,B1,2,5,2
+efficient,verimli,Sıfat,B1,2,9,4
+enthusiastic,hevesli,Sıfat,B1,2,12,5
+flexible,esnek,Sıfat,B1,2,8,3
+frustrated,hayal kırıklığına uğramış,Sıfat,B1,2,10,4
+insecure,güvensiz,Sıfat,B1,2,8,3
+intelligent,zeki,Sıfat,B1,2,11,4
+independent,bağımsız,Sıfat,B1,2,11,4
+jealous,kıskanç,Sıfat,B1,2,7,3
+lazy,tembel,Sıfat,B1,2,4,2
+logical,mantıklı,Sıfat,B1,2,7,3
+mature,olgun,Sıfat,B1,2,6,3
+modest,mütevazi,Sıfat,B1,2,6,3
+naive,saf,Sıfat,B1,2,5,2
+objective,nesnel,Sıfat,B1,2,9,4
+optimistic,iyimser,Sıfat,B1,2,10,4
+pessimistic,kötümser,Sıfat,B1,2,11,4
+practical,pratik,Sıfat,B1,2,9,4
+reliable,güvenilir,Sıfat,B1,2,8,3
+resourceful,becerikli,Sıfat,B1,2,11,4
+sensible,makul,Sıfat,B1,2,8,3
+sincere,içten,Sıfat,B1,2,7,3
+stubborn,inatçı,Sıfat,B1,2,8,3
+tolerant,hoşgörülü,Sıfat,B1,2,8,3
+trustworthy,güvenilir,Sıfat,B1,2,11,4
+versatile,çok yönlü,Sıfat,B1,2,9,4
+vulnerable,kırılgan,Sıfat,B1,2,10,4
+well-behaved,terbiyeli,Sıfat,B1,2,12,5
+well-known,ünlü,Sıfat,B1,2,10,4
+wise,bilge,Sıfat,A2,1,4,2
+witty,nükteli,Sıfat,B1,2,5,2
+actually,aslında,Zarf,B1,2,8,3
+basically,temelde,Zarf,B1,2,9,4
+certainly,kesinlikle,Zarf,B1,2,9,4
+clearly,açıkça,Zarf,B1,2,7,3
+completely,tamamen,Zarf,B1,2,10,4
+constantly,sürekli,Zarf,B1,2,10,4
+deliberately,kasıtlı olarak,Zarf,B1,2,12,5
+directly,doğrudan,Zarf,B1,2,8,3
+effectively,etkili bir şekilde,Zarf,B1,2,11,4
+entirely,tamamen,Zarf,B1,2,8,3
+especially,özellikle,Zarf,B1,2,10,4
+eventually,sonunda,Zarf,B1,2,10,4
+exactly,tam olarak,Zarf,B1,2,7,3
+extremely,aşırı derecede,Zarf,B1,2,9,4
+finally,son olarak,Zarf,B1,2,7,3
+generally,genellikle,Zarf,B1,2,9,4
+gradually,yavaş yavaş,Zarf,B1,2,9,4
+immediately,hemen,Zarf,B1,2,11,4
+increasingly,giderek,Zarf,B1,2,12,5
+initially,başlangıçta,Zarf,B1,2,9,4
+largely,büyük ölçüde,Zarf,B1,2,7,3
+mainly,çoğunlukla,Zarf,B1,2,6,3
+naturally,doğal olarak,Zarf,B1,2,9,4
+necessarily,zorunlu olarak,Zarf,B1,2,11,4
+normally,normalde,Zarf,B1,2,8,3
+obviously,açıkçası,Zarf,B1,2,9,4
+occasionally,ara sıra,Zarf,B1,2,12,5
+particularly,özellikle,Zarf,B1,2,12,5
+perfectly,mükemmel bir şekilde,Zarf,B1,2,9,4
+possibly,muhtemelen,Zarf,B1,2,8,3
+precisely,tam olarak,Zarf,B1,2,9,4
+primarily,öncelikle,Zarf,B1,2,9,4
+probably,muhtemelen,Zarf,B1,2,8,3
+properly,düzgün bir şekilde,Zarf,B1,2,8,3
+reasonably,makul bir şekilde,Zarf,B1,2,10,4
+regularly,düzenli olarak,Zarf,B1,2,9,4
+relatively,nispeten,Zarf,B1,2,10,4
+repeatedly,tekrar tekrar,Zarf,B1,2,10,4
+simply,basitçe,Zarf,B1,2,6,3
+slightly,biraz,Zarf,B1,2,8,3
+specifically,özellikle,Zarf,B1,2,12,5
+strongly,kuvvetle,Zarf,A2,1,8,3
+suddenly,aniden,Zarf,A2,1,8,3
+totally,tamamen,Zarf,B1,2,7,3
+ultimately,sonuç olarak,Zarf,B1,2,10,4
+abandon,terk etmek,Fiil,B1,2,7,3
+absorb,emmek/özümsemek,Fiil,B1,2,6,3
+accelerate,hızlandırmak,Fiil,B1,2,10,4
+accommodate,barındırmak,Fiil,B1,2,11,4
+accompany,eşlik etmek,Fiil,B1,2,9,4
+accomplish,başarmak,Fiil,B1,2,10,4
+accumulate,biriktirmek,Fiil,B1,2,10,4
+acknowledge,kabul etmek,Fiil,B1,2,11,4
+acquire,edinmek,Fiil,B1,2,7,3
+adapt,uyarlamak,Fiil,B1,2,5,2
+adjust,ayarlamak,Fiil,B1,2,6,3
+administer,yönetmek,Fiil,B1,2,10,4
+adopt,benimsemek,Fiil,B1,2,5,2
+advance,ilerlemek,Fiil,B1,2,7,3
+advertise,reklam yapmak,Fiil,B1,2,9,4
+affect,etkilemek,Fiil,B1,2,6,3
+allocate,tahsis etmek,Fiil,B1,2,8,3
+alter,değiştirmek,Fiil,B1,2,5,2
+amplify,güçlendirmek,Fiil,B1,2,7,3
+analyze,analiz etmek,Fiil,B1,2,7,3
+announce,duyurmak,Fiil,B1,2,8,3
+anticipate,tahmin etmek,Fiil,B1,2,10,4
+appreciate,takdir etmek,Fiil,B1,2,10,4
+approach,yaklaşmak,Fiil,B1,2,8,3
+assemble,toplamak,Fiil,B1,2,8,3
+assess,değerlendirmek,Fiil,B1,2,6,3
+assign,atamak,Fiil,B1,2,6,3
+assist,yardım etmek,Fiil,B1,2,6,3
+assume,varsaymak,Fiil,B1,2,6,3
+attain,ulaşmak,Fiil,B1,2,6,3
+attempt,girişmek,Fiil,B1,2,7,3
+attract,çekmek,Fiil,B1,2,7,3
+authorize,yetkilendirmek,Fiil,B1,2,9,4
+accommodating,uyumlu,Sıfat,B2,3,13,5
+accountable,sorumlu,Sıfat,B2,3,11,4
+accustomed,alışkın,Sıfat,B2,3,10,4
+adequate,yeterli,Sıfat,B2,3,8,3
+alternative,alternatif,Sıfat,B2,3,11,4
+apparent,belirgin,Sıfat,B2,3,8,3
+arbitrary,keyfi,Sıfat,B2,3,9,4
+artificial,yapay,Sıfat,B2,3,10,4
+audible,işitilebilir,Sıfat,B2,3,7,3
+authentic,özgün,Sıfat,B2,3,9,4
+beneficial,faydalı,Sıfat,B2,3,10,4
+capable,yetenekli,Sıfat,B2,3,7,3
+characteristic,karakteristik,Sıfat,B2,3,14,5
+coherent,tutarlı,Sıfat,B2,3,8,3
+collective,kolektif,Sıfat,B2,3,10,4
+compatible,uyumlu,Sıfat,B2,3,10,4
+competitive,rekabetçi,Sıfat,B2,3,11,4
+comprehensive,kapsamlı,Sıfat,B2,3,13,5
+conscious,bilinçli,Sıfat,B2,3,9,4
+consecutive,ardışık,Sıfat,B2,3,11,4
+considerable,önemli,Sıfat,B2,3,12,5
+consistent,tutarlı,Sıfat,B2,3,10,4
+controversial,tartışmalı,Sıfat,B2,3,13,5
+conventional,geleneksel,Sıfat,B2,3,12,5
+convincing,ikna edici,Sıfat,B2,3,10,4
+cumulative,kümülatif,Sıfat,B2,3,10,4
+decisive,kesin,Sıfat,B2,3,8,3
+definite,kesin,Sıfat,B2,3,8,3
+delicate,hassas,Sıfat,B2,3,8,3
+determined,kararlı,Sıfat,B1,2,10,4
+diplomatic,diplomatik,Sıfat,B2,3,10,4
+distinct,belirgin,Sıfat,B2,3,8,3
+diverse,çeşitli,Sıfat,B2,3,7,3
+dominant,baskın,Sıfat,B2,3,8,3
+dramatic,dramatik,Sıfat,B2,3,8,3
+dynamic,dinamik,Sıfat,B2,3,7,3
+efficient,verimli,Sıfat,B1,2,9,4
+elaborate,ayrıntılı,Sıfat,B2,3,9,4
+accordingly,buna göre,Zarf,B2,3,11,4
+adequately,yeterince,Zarf,B2,3,10,4
+adversely,olumsuz bir şekilde,Zarf,B2,3,9,4
+apparently,görünüşe göre,Zarf,B2,3,10,4
+approximately,yaklaşık olarak,Zarf,B2,3,13,5
+automatically,otomatik olarak,Zarf,B2,3,13,5
+briefly,kısaca,Zarf,B2,3,7,3
+casually,rahatça,Zarf,B2,3,8,3
+cautiously,temkinli bir şekilde,Zarf,B2,3,10,4
+closely,yakından,Zarf,B2,3,7,3
+commonly,yaygın olarak,Zarf,B2,3,8,3
+consciously,bilinçli olarak,Zarf,B2,3,11,4
+consequently,sonuç olarak,Zarf,B2,3,12,5
+continuously,sürekli olarak,Zarf,B2,3,12,5
+conversely,aksine,Zarf,B2,3,10,4
+critically,eleştirel bir şekilde,Zarf,B2,3,10,4
+cunningly,kurnazca,Zarf,B2,3,9,4
+curiously,merakla,Zarf,B2,3,9,4
+desperately,umutsuzca,Zarf,B2,3,11,4
+differently,farklı bir şekilde,Zarf,B2,3,11,4
+elsewhere,başka bir yerde,Zarf,B2,3,9,4
+enormously,muazzam bir şekilde,Zarf,B2,3,10,4
+accompany,eşlik etmek,Fiil,B1,2,9,4
+accumulate,biriktirmek,Fiil,B1,2,10,4
+acquire,edinmek,Fiil,B1,2,7,3
+adapt,uyarlamak,Fiil,B1,2,5,2
+adjust,ayarlamak,Fiil,B1,2,6,3
+administer,yönetmek,Fiil,B1,2,10,4
+advocate,savunmak,Fiil,B2,3,8,3
+affect,etkilemek,Fiil,B1,2,6,3
+aggregate,toplamak,Fiil,B2,3,9,4
+alienate,yabancılaştırmak,Fiil,B2,3,8,3
+allocate,tahsis etmek,Fiil,B1,2,8,3
+amend,düzeltmek,Fiil,B2,3,5,2
+appraise,değerlendirmek,Fiil,B2,3,8,3
+ascertain,belirlemek,Fiil,B2,3,9,4
+assess,değerlendirmek,Fiil,B1,2,6,3
+assume,varsaymak,Fiil,B1,2,6,3
+attain,ulaşmak,Fiil,B1,2,6,3
+authorize,yetkilendirmek,Fiil,B1,2,9,4
+balance,dengelemek,Fiil,B2,3,7,3
+bargain,pazarlık etmek,Fiil,B2,3,7,3
+benefit,yararlanmak,Fiil,B2,3,7,3
+brief,özetlemek,Fiil,B2,3,5,2
+broaden,genişletmek,Fiil,B2,3,7,3
+capture,yakalamak,Fiil,A2,1,7,3
+categorize,kategorize etmek,Fiil,B2,3,10,4
+clarify,açıklığa kavuşturmak,Fiil,B2,3,7,3
+coincide,çakışmak,Fiil,B2,3,8,3
+collapse,çökmek,Fiil,B2,3,8,3
+comment,yorum yapmak,Fiil,B2,3,7,3
+commute,gidip gelmek,Fiil,B2,3,7,3
+compile,derlemek,Fiil,B2,3,7,3
+conceive,tasarlamak,Fiil,B2,3,8,3
+concentrate,konsantre olmak,Fiil,B2,3,11,4
+conclude,sonuçlandırmak,Fiil,B2,3,8,3
+conduct,yürütmek,Fiil,B2,3,7,3
+abbreviated,kısaltılmış,Sıfat,C1,4,11,4
+abstract,soyut,Sıfat,C1,4,8,3
+academic,akademik,Sıfat,C1,4,8,3
+accessible,erişilebilir,Sıfat,C1,4,10,4
+acclaimed,beğenilmiş,Sıfat,C1,4,9,4
+accomplished,başarılı,Sıfat,C1,4,12,5
+accountable,sorumlu,Sıfat,B2,3,11,4
+adaptive,uyarlanabilir,Sıfat,C1,4,8,3
+adept,usta,Sıfat,C1,4,5,2
+adverse,olumsuz,Sıfat,C1,4,7,3
+aesthetic,estetik,Sıfat,C1,4,9,4
+affluent,varlıklı,Sıfat,C1,4,8,3
+ambiguous,belirsiz,Sıfat,C1,4,9,4
+analogous,benzer,Sıfat,C1,4,9,4
+apprehensive,kaygılı,Sıfat,C1,4,12,5
+articulate,düzgün konuşan,Sıfat,C1,4,10,4
+authenticated,doğrulanmış,Sıfat,C1,4,13,5
+autonomous,özerk,Sıfat,C1,4,10,4
+benevolent,hayırsever,Sıfat,C1,4,10,4
+charismatic,karizmatik,Sıfat,C1,4,11,4
+coherent,tutarlı,Sıfat,B2,3,8,3
+collaborative,işbirlikçi,Sıfat,C1,4,13,5
+compassionate,şefkatli,Sıfat,C1,4,13,5
+compatible,uyumlu,Sıfat,B2,3,10,4
+competent,yetenekli,Sıfat,C1,4,9,4
+complacent,kayıtsız,Sıfat,C1,4,10,4
+comprehensive,kapsamlı,Sıfat,B2,3,13,5
+compulsory,zorunlu,Sıfat,C1,4,10,4
+conceivable,düşünülebilir,Sıfat,C1,4,11,4
+confidential,gizli,Sıfat,C1,4,12,5
+conservative,muhafazakar,Sıfat,C1,4,12,5
+consistent,tutarlı,Sıfat,B2,3,10,4
+accordingly,buna göre,Zarf,B2,3,11,4
+accountably,sorumlu bir şekilde,Zarf,C1,4,11,4
+adaptively,uyarlanabilir şekilde,Zarf,C1,4,10,4
+adequately,yeterince,Zarf,B2,3,10,4
+adversely,olumsuz şekilde,Zarf,C1,4,9,4
+aesthetically,estetik açıdan,Zarf,C1,4,13,5
+allegedly,iddiaya göre,Zarf,C1,4,9,4
+alternatively,alternatif olarak,Zarf,C1,4,13,5
+ambiguously,belirsiz bir şekilde,Zarf,C1,4,11,4
+analogously,benzer şekilde,Zarf,C1,4,11,4
+apparently,görünüşe göre,Zarf,B2,3,10,4
+appropriately,uygun bir şekilde,Zarf,C1,4,13,5
+approximately,yaklaşık olarak,Zarf,B2,3,13,5
+authoritatively,otoriter bir şekilde,Zarf,C1,4,15,6
+authentically,özgün bir şekilde,Zarf,C1,4,13,5
+automatically,otomatik olarak,Zarf,B2,3,13,5
+beneficially,faydalı bir şekilde,Zarf,C1,4,12,5
+broadly,geniş çapta,Zarf,C1,4,7,3
+chronologically,kronolojik olarak,Zarf,C1,4,15,6
+circumstantially,dolaylı olarak,Zarf,C1,4,16,6
+coherently,tutarlı bir şekilde,Zarf,C1,4,10,4
+collaboratively,işbirliği içinde,Zarf,C1,4,15,6
+collectively,kolektif olarak,Zarf,C1,4,12,5
+competently,yeterli bir şekilde,Zarf,C1,4,11,4
+comprehensively,kapsamlı bir şekilde,Zarf,C1,4,15,6
+conclusively,kesin olarak,Zarf,C1,4,12,5
+concurrently,eş zamanlı olarak,Zarf,C1,4,12,5
+confidently,kendinden emin bir şekilde,Zarf,C1,4,11,4
+consecutively,ardışık olarak,Zarf,C1,4,13,5
+consistently,tutarlı bir şekilde,Zarf,C1,4,12,5
+conspicuously,göze çarpan bir şekilde,Zarf,C1,4,13,5
+constructively,yapıcı bir şekilde,Zarf,C1,4,14,5
+contemporarily,çağdaş olarak,Zarf,C1,4,14,5
+continuously,sürekli olarak,Zarf,B2,3,12,5
+abbreviate,kısaltmak,Fiil,C1,4,10,4
+absorb,emmek,Fiil,C1,4,6,3
+accelerate,hızlandırmak,Fiil,B1,2,10,4
+accommodate,barındırmak,Fiil,B1,2,11,4
+accompany,eşlik etmek,Fiil,B1,2,9,4
+accomplish,başarmak,Fiil,B1,2,10,4
+accumulate,biriktirmek,Fiil,B1,2,10,4
+acknowledge,kabul etmek,Fiil,B1,2,11,4
+acquire,edinmek,Fiil,B1,2,7,3
+adapt,uyarlamak,Fiil,B1,2,5,2
+adjust,ayarlamak,Fiil,B1,2,6,3
+administer,yönetmek,Fiil,B1,2,10,4
+adopt,benimsemek,Fiil,B1,2,5,2
+advance,ilerlemek,Fiil,B1,2,7,3
+advertise,reklam yapmak,Fiil,B1,2,9,4
+affect,etkilemek,Fiil,B1,2,6,3
+allocate,tahsis etmek,Fiil,B1,2,8,3
+alter,değiştirmek,Fiil,B1,2,5,2
+amplify,güçlendirmek,Fiil,B1,2,7,3
+analyze,analiz etmek,Fiil,B1,2,7,3
+announce,duyurmak,Fiil,B1,2,8,3
+anticipate,tahmin etmek,Fiil,B1,2,10,4
+appreciate,takdir etmek,Fiil,B1,2,10,4
+approach,yaklaşmak,Fiil,B1,2,8,3
+assemble,toplamak,Fiil,B1,2,8,3
+assess,değerlendirmek,Fiil,B1,2,6,3
+assign,atamak,Fiil,B1,2,6,3
+assist,yardım etmek,Fiil,B1,2,6,3
+assume,varsaymak,Fiil,B1,2,6,3
+attain,ulaşmak,Fiil,B1,2,6,3
+attempt,girişmek,Fiil,B1,2,7,3
+attract,çekmek,Fiil,B1,2,7,3
+authorize,yetkilendirmek,Fiil,B1,2,9,4
+balance,dengelemek,Fiil,B2,3,7,3
+bargain,pazarlık etmek,Fiil,B2,3,7,3
+benefit,yararlanmak,Fiil,B2,3,7,3
+broaden,genişletmek,Fiil,B2,3,7,3

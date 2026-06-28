@@ -1,0 +1,182 @@
+{% extends "base.html" %} {% block title %}LinguaAI - Yapay Zeka ile Dil
+Öğrenme{% endblock %} {% block content %}
+<!-- HERO -->
+<section class="hero premium-hero">
+  <div class="container">
+    <div class="hero-wrapper">
+      <div class="hero-content" data-aos="fade-up">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          AI Destekli Dil Öğrenme
+        </div>
+        <h1>
+          İngilizce'yi<br />
+          <span class="gradient-text">Yapay Zeka ile</span><br />
+          Öğrenin
+        </h1>
+        <p class="hero-text">
+          750+ kelime, 5 seviye, 3 kelime türü ile İngilizce seviyenizi
+          belirleyin ve kelime bilginizi geliştirin.
+        </p>
+        <div class="hero-actions">
+          <a href="/predict" class="btn btn-primary btn-glow">
+            <i class="fas fa-graduation-cap"></i> Seviyeni Belirle
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="/words" class="btn btn-outline">
+            <i class="fas fa-book-open"></i> Kelimeleri Keşfet
+          </a>
+        </div>
+        <div class="hero-trust">
+          <span>⭐ 750+ Kelime</span>
+          <span>🎯 %92 Doğruluk</span>
+          <span>🏆 5 Seviye</span>
+        </div>
+      </div>
+      <div class="hero-visual" data-aos="fade-left">
+        <div class="hero-card premium-card">
+          <div class="card-header">
+            <span class="card-icon">📊</span>
+            <span class="card-title">Kelime Havuzu</span>
+          </div>
+          <div class="card-body">
+            <div class="level-progress">
+              <div class="level-row">
+                <span class="level-label">A1</span>
+                <div class="level-bar"><div style="width: 100%"></div></div>
+                <span class="level-count">150</span>
+              </div>
+              <div class="level-row">
+                <span class="level-label">A2</span>
+                <div class="level-bar"><div style="width: 100%"></div></div>
+                <span class="level-count">150</span>
+              </div>
+              <div class="level-row">
+                <span class="level-label">B1</span>
+                <div class="level-bar"><div style="width: 100%"></div></div>
+                <span class="level-count">150</span>
+              </div>
+              <div class="level-row">
+                <span class="level-label">B2</span>
+                <div class="level-bar"><div style="width: 100%"></div></div>
+                <span class="level-count">150</span>
+              </div>
+              <div class="level-row">
+                <span class="level-label">C1</span>
+                <div class="level-bar"><div style="width: 100%"></div></div>
+                <span class="level-count">150</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <span class="badge-success"
+              ><i class="fas fa-check-circle"></i> 750+ Kelime</span
+            >
+            <span class="badge-info"><i class="fas fa-bolt"></i> 5 Seviye</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats premium-stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item" data-aos="fade-up">
+        <div class="stat-icon">📚</div>
+        <div class="stat-number" data-count="750">750+</div>
+        <div class="stat-label">Kelime</div>
+        <div class="stat-desc">Sıfat, Zarf, Fiil</div>
+      </div>
+      <div class="stat-item" data-aos="fade-up" data-delay="100">
+        <div class="stat-icon">📊</div>
+        <div class="stat-number" data-count="5">5</div>
+        <div class="stat-label">Seviye</div>
+        <div class="stat-desc">A1'den C1'e</div>
+      </div>
+      <div class="stat-item" data-aos="fade-up" data-delay="200">
+        <div class="stat-icon">🎯</div>
+        <div class="stat-number" data-count="92">%92</div>
+        <div class="stat-label">Doğruluk</div>
+        <div class="stat-desc">AI Tabanlı</div>
+      </div>
+      <div class="stat-item" data-aos="fade-up" data-delay="300">
+        <div class="stat-icon">🧠</div>
+        <div class="stat-number" data-count="3">3</div>
+        <div class="stat-label">Kelime Türü</div>
+        <div class="stat-desc">Sıfat, Zarf, Fiil</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features premium-features">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <h2>🚀 <span class="gradient-text">Özellikler</span></h2>
+      <p>LinguaAI ile İngilizce öğrenmeyi keyifli hale getirin</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card premium" data-aos="flip-up">
+        <div class="feature-icon">🎯</div>
+        <h3>Seviye Belirleme</h3>
+        <p>Bir kelime gir, seviyeni anında öğren</p>
+        <a href="/predict" class="feature-link">Hemen Dene →</a>
+      </div>
+      <div class="feature-card premium" data-aos="flip-up" data-delay="100">
+        <div class="feature-icon">📚</div>
+        <h3>Kapsamlı Kelime Listeleri</h3>
+        <p>Seviyene göre sıfat, zarf, fiil listeleri</p>
+        <a href="/words" class="feature-link">Keşfet →</a>
+      </div>
+      <div class="feature-card premium" data-aos="flip-up" data-delay="200">
+        <div class="feature-icon">🧠</div>
+        <h3>Interaktif Pratik</h3>
+        <p>Öğrendiğin kelimelerle test çöz</p>
+        <a href="/practice" class="feature-link">Başla →</a>
+      </div>
+      <div class="feature-card premium" data-aos="flip-up" data-delay="300">
+        <div class="feature-icon">📈</div>
+        <h3>İlerleme Takibi</h3>
+        <p>Kelime bilgini geliştir, seviyen yükselsin</p>
+        <a href="/practice" class="feature-link">Geliş →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEARNING TIPS -->
+<section class="learning-tips">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <h2>💡 <span class="gradient-text">İngilizce Öğrenme İpuçları</span></h2>
+      <p>Kelime öğrenmeyi daha etkili hale getirin</p>
+    </div>
+    <div class="tips-grid" data-aos="fade-up">
+      <div class="tip-card">
+        <div class="tip-icon">📝</div>
+        <h4>Her gün 5 kelime öğren</h4>
+        <p>Küçük adımlarla büyük ilerleme kaydedin</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">🔊</div>
+        <h4>Kelimeyi sesli tekrar et</h4>
+        <p>Telaffuz ve hafıza gücünü artır</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">✍️</div>
+        <h4>Cümle içinde kullan</h4>
+        <p>Kelimeyi bağlamıyla öğren</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">🔄</div>
+        <h4>Tekrar et</h4>
+        <p>Unutmamak için düzenli tekrar yap</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="tr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      {% block title %}LinguaAI - Yapay Zeka ile Dil Öğrenme{% endblock %}
+    </title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/dark-mode.css') }}"
+    />
+  </head>
+  <body>
+    <div id="preloader">
+      <div class="loader">
+        <div class="loader-ring"></div>
+        <div class="loader-text">LinguaAI</div>
+      </div>
+    </div>
+
+    <nav class="navbar glass" id="navbar">
+      <div class="container">
+        <div class="nav-brand">
+          <a href="/">
+            <span class="brand-icon">📚</span>
+            <span class="brand-text"
+              >Lingua<span class="highlight">AI</span></span
+            >
+          </a>
+        </div>
+
+        <ul class="nav-menu">
+          <li>
+            <a href="/" class="{% if request.path == '/' %}active{% endif %}">
+              <i class="fas fa-home"></i> Ana Sayfa
+            </a>
+          </li>
+          <li>
+            <a
+              href="/predict"
+              class="{% if request.path == '/predict' %}active{% endif %}"
+            >
+              <i class="fas fa-graduation-cap"></i> Seviye Belirle
+            </a>
+          </li>
+          <li>
+            <a
+              href="/words"
+              class="{% if request.path == '/words' %}active{% endif %}"
+            >
+              <i class="fas fa-book"></i> Kelime Listesi
+            </a>
+          </li>
+          <li>
+            <a
+              href="/practice"
+              class="{% if request.path == '/practice' %}active{% endif %}"
+            >
+              <i class="fas fa-brain"></i> Pratik Yap
+            </a>
+          </li>
+          <li>
+            <a
+              href="/about"
+              class="{% if request.path == '/about' %}active{% endif %}"
+            >
+              <i class="fas fa-info-circle"></i> Hakkında
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <button id="themeToggle" class="theme-btn">
+            <i class="fas fa-moon"></i>
+          </button>
+          <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main>{% block content %}{% endblock %}</main>
+
+    <footer class="footer glass">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <h3>📚 Lingua<span class="highlight">AI</span></h3>
+            <p>
+              Yapay zeka ile dil seviyesi belirleme ve kelime öğrenme sistemi
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4>Hızlı Erişim</h4>
+            <ul>
+              <li>
+                <a href="/predict"
+                  ><i class="fas fa-chevron-right"></i> Seviye Belirle</a
+                >
+              </li>
+              <li>
+                <a href="/words"
+                  ><i class="fas fa-chevron-right"></i> Kelime Listesi</a
+                >
+              </li>
+              <li>
+                <a href="/practice"
+                  ><i class="fas fa-chevron-right"></i> Pratik Yap</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-tech">
+            <h4>Teknolojiler</h4>
+            <ul>
+              <li><span class="tech-badge">Python</span> Flask</li>
+              <li><span class="tech-badge">ML</span> Random Forest</li>
+              <li><span class="tech-badge">AI</span> %92 Doğruluk</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 LinguaAI - Yapay Zeka ile Dil Öğrenme Sistemi</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  </body>
+</html>

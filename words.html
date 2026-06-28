@@ -1,0 +1,195 @@
+{% extends "base.html" %} {% block title %}Kelime Listesi - LinguaAI{% endblock
+%} {% block content %}
+<section class="page-header premium-header">
+  <div class="container">
+    <h1 data-aos="fade-up">📚 Kelime Listesi</h1>
+    <p data-aos="fade-up" data-delay="100">
+      İngilizce kelimeler ve Türkçe anlamları
+    </p>
+  </div>
+</section>
+
+<section class="words-section">
+  <div class="container">
+    <div class="words-filters" data-aos="fade-up">
+      <div class="filter-group">
+        <label><i class="fas fa-layer-group"></i> Seviye</label>
+        <select id="levelSelect" onchange="updateWords()">
+          {% for level in levels %} {% if level == selected_level %}
+          <option value="{{ level }}" selected>{{ level }}</option>
+          {% else %}
+          <option value="{{ level }}">{{ level }}</option>
+          {% endif %} {% endfor %}
+        </select>
+      </div>
+      <div class="filter-group">
+        <label><i class="fas fa-tag"></i> Kelime Türü</label>
+        <select id="typeSelect" onchange="updateWords()">
+          {% if selected_type == "Sıfat" %}
+          <option value="Sıfat" selected>📝 Sıfat</option>
+          <option value="Zarf">🔄 Zarf</option>
+          <option value="Fiil">⚡ Fiil</option>
+          {% elif selected_type == "Zarf" %}
+          <option value="Sıfat">📝 Sıfat</option>
+          <option value="Zarf" selected>🔄 Zarf</option>
+          <option value="Fiil">⚡ Fiil</option>
+          {% else %}
+          <option value="Sıfat">📝 Sıfat</option>
+          <option value="Zarf">🔄 Zarf</option>
+          <option value="Fiil" selected>⚡ Fiil</option>
+          {% endif %}
+        </select>
+      </div>
+      <div class="filter-info">
+        <span id="wordCount">{{ word_list|length }}</span>
+        <span>kelime</span>
+      </div>
+      <div class="filter-search">
+        <input
+          type="text"
+          id="wordSearch"
+          placeholder="🔍 İngilizce/Türkçe ara..."
+          oninput="filterWords()"
+        />
+      </div>
+    </div>
+
+    <div class="words-grid" id="wordsGrid" data-aos="fade-up">
+      {% if word_list %} {% for word in word_list %}
+      <div
+        class="word-card"
+        data-word="{{ word.kelime|lower }}"
+        data-tr="{{ word.turkce|lower }}"
+      >
+        <span class="word">{{ word.kelime }}</span>
+        <span class="word-tr">{{ word.turkce }}</span>
+        <span class="word-badge">{{ selected_level }}</span>
+        <button
+          class="word-save"
+          onclick="saveWord('{{ word.kelime }}')"
+          title="Kaydet"
+        >
+          <i class="far fa-bookmark"></i>
+        </button>
+      </div>
+      {% endfor %} {% else %}
+      <div class="empty-state">
+        <div class="empty-icon">📭</div>
+        <h3>Bu seviyede kelime yok</h3>
+        <p>Başka bir seviye veya tür seçin.</p>
+      </div>
+      {% endif %}
+    </div>
+
+    <div class="words-pagination" data-aos="fade-up">
+      <button class="page-btn" onclick="changePage(-1)">◀ Önceki</button>
+      <span id="pageInfo">Sayfa 1 / 1</span>
+      <button class="page-btn" onclick="changePage(1)">Sonraki ▶</button>
+    </div>
+  </div>
+</section>
+
+<script>
+  function updateWords() {
+    const level = document.getElementById("levelSelect").value;
+    const type = document.getElementById("typeSelect").value;
+    window.location.href = "/words?level=" + level + "&type=" + type;
+  }
+
+  function filterWords() {
+    const search = document.getElementById("wordSearch").value.toLowerCase();
+    const cards = document.querySelectorAll(".word-card");
+    let count = 0;
+    cards.forEach((card) => {
+      const wordEn = card.dataset.word || "";
+      const wordTr = card.dataset.tr || "";
+      if (wordEn.includes(search) || wordTr.includes(search)) {
+        card.style.display = "block";
+        count++;
+      } else {
+        card.style.display = "none";
+      }
+    });
+    document.getElementById("wordCount").textContent = count;
+  }
+
+  function saveWord(word) {
+    const btn = event.target.closest(".word-save");
+    const icon = btn.querySelector("i");
+    if (icon.classList.contains("far")) {
+      icon.classList.remove("far");
+      icon.classList.add("fas");
+      icon.style.color = "#FF6B6B";
+      showNotification('✅ "' + word + '" kaydedildi!', "success");
+    } else {
+      icon.classList.remove("fas");
+      icon.classList.add("far");
+      icon.style.color = "";
+      showNotification('❌ "' + word + '" kaldırıldı', "error");
+    }
+  }
+
+  let currentPage = 0;
+  const itemsPerPage = 24;
+
+  function changePage(delta) {
+    const cards = document.querySelectorAll(".word-card");
+    const totalPages = Math.ceil(cards.length / itemsPerPage);
+    currentPage = Math.max(0, Math.min(totalPages - 1, currentPage + delta));
+
+    cards.forEach((card, index) => {
+      card.style.display =
+        index >= currentPage * itemsPerPage &&
+        index < (currentPage + 1) * itemsPerPage
+          ? "block"
+          : "none";
+    });
+
+    document.getElementById("pageInfo").textContent =
+      "Sayfa " + (currentPage + 1) + " / " + Math.max(1, totalPages);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    const cards = document.querySelectorAll(".word-card");
+    cards.forEach((card) => (card.style.display = "block"));
+    document.getElementById("wordCount").textContent = cards.length;
+  });
+</script>
+
+<style>
+  .word-card .word {
+    font-size: 1.2rem;
+    font-weight: 700;
+    display: block;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+  }
+
+  .word-card .word-tr {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .word-card .word-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    font-size: 0.6rem;
+    padding: 2px 8px;
+    border-radius: 12px;
+    background: var(--primary);
+    color: white;
+  }
+
+  @media (max-width: 480px) {
+    .word-card .word {
+      font-size: 1rem;
+    }
+    .word-card .word-tr {
+      font-size: 0.75rem;
+    }
+  }
+</style>
+{% endblock %}

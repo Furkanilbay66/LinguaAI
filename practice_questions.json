@@ -1,0 +1,548 @@
+[
+  {
+    "type": "fill_blank",
+    "level": "A1",
+    "question": "I ___ a student.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correct": "am",
+    "explanation": "\"I\" ile \"am\" kullanılır. (Ben bir öğrenciyim.)"
+  },
+  {
+    "type": "fill_blank",
+    "level": "A1",
+    "question": "She ___ to school every day.",
+    "options": [
+      "go",
+      "goes",
+      "going",
+      "went"
+    ],
+    "correct": "goes",
+    "explanation": "\"She\" ile \"goes\" kullanılır. (O her gün okula gider.)"
+  },
+  {
+    "type": "word_match",
+    "level": "A1",
+    "question": "\"Apple\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Elma",
+      "Armut",
+      "Üzüm",
+      "Muz"
+    ],
+    "correct": "Elma",
+    "explanation": "Apple = Elma"
+  },
+  {
+    "type": "fill_blank",
+    "level": "A1",
+    "question": "They ___ playing football.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correct": "are",
+    "explanation": "\"They\" ile \"are\" kullanılır. (Onlar futbol oynuyor.)"
+  },
+  {
+    "type": "word_match",
+    "level": "A1",
+    "question": "\"House\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Ev",
+      "Araba",
+      "Okul",
+      "Bahçe"
+    ],
+    "correct": "Ev",
+    "explanation": "House = Ev"
+  },
+  {
+    "type": "fill_blank",
+    "level": "A1",
+    "question": "We ___ happy today.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correct": "are",
+    "explanation": "\"We\" ile \"are\" kullanılır. (Biz bugün mutluyuz.)"
+  },
+  {
+    "type": "word_match",
+    "level": "A1",
+    "question": "\"Book\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Kitap",
+      "Defter",
+      "Kalem",
+      "Silgi"
+    ],
+    "correct": "Kitap",
+    "explanation": "Book = Kitap"
+  },
+  {
+    "type": "fill_blank",
+    "level": "A1",
+    "question": "I ___ breakfast at 8 am.",
+    "options": [
+      "have",
+      "has",
+      "had",
+      "having"
+    ],
+    "correct": "have",
+    "explanation": "\"I\" ile \"have\" kullanılır. (Ben kahvaltıyı sabah 8'de yaparım.)"
+  },
+  {
+    "type": "word_match",
+    "level": "A1",
+    "question": "\"Happy\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Mutlu",
+      "Üzgün",
+      "Kızgın",
+      "Şaşkın"
+    ],
+    "correct": "Mutlu",
+    "explanation": "Happy = Mutlu"
+  },
+  {
+    "type": "fill_blank",
+    "level": "A1",
+    "question": "She ___ a doctor.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correct": "is",
+    "explanation": "\"She\" ile \"is\" kullanılır. (O bir doktordur.)"
+  },
+  {
+    "type": "fill_blank",
+    "level": "A1",
+    "question": "You ___ my friend.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correct": "are",
+    "explanation": "\"You\" ile \"are\" kullanılır. (Sen benim arkadaşımsın.)"
+  },
+  {
+    "type": "word_match",
+    "level": "A1",
+    "question": "\"Car\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Araba",
+      "Ev",
+      "Okul",
+      "Bahçe"
+    ],
+    "correct": "Araba",
+    "explanation": "Car = Araba"
+  },
+  {
+    "type": "fill_blank",
+    "level": "A2",
+    "question": "I have ___ finished my homework.",
+    "options": [
+      "yet",
+      "already",
+      "still",
+      "ever"
+    ],
+    "correct": "already",
+    "explanation": "\"Already\" olumlu cümlelerde \"zaten\" anlamında kullanılır. (Ödevimi zaten bitirdim.)"
+  },
+  {
+    "type": "fill_blank",
+    "level": "A2",
+    "question": "She is ___ than her sister.",
+    "options": [
+      "tall",
+      "taller",
+      "tallest",
+      "more tall"
+    ],
+    "correct": "taller",
+    "explanation": "İki kişi karşılaştırılırken \"-er\" eki kullanılır. (O, kız kardeşinden daha uzundur.)"
+  },
+  {
+    "type": "word_match",
+    "level": "A2",
+    "question": "\"Beautiful\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Çirkin",
+      "Güzel",
+      "Hızlı",
+      "Yavaş"
+    ],
+    "correct": "Güzel",
+    "explanation": "Beautiful = Güzel"
+  },
+  {
+    "type": "fill_blank",
+    "level": "A2",
+    "question": "They ___ watching TV now.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correct": "are",
+    "explanation": "\"They\" ile \"are\" kullanılır. (Onlar şimdi TV izliyor.)"
+  },
+  {
+    "type": "word_match",
+    "level": "A2",
+    "question": "\"Quickly\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Hızlıca",
+      "Yavaşça",
+      "Dikkatlice",
+      "Güzelce"
+    ],
+    "correct": "Hızlıca",
+    "explanation": "Quickly = Hızlıca"
+  },
+  {
+    "type": "fill_blank",
+    "level": "A2",
+    "question": "He has ___ lived here for 5 years.",
+    "options": [
+      "been",
+      "be",
+      "being",
+      "was"
+    ],
+    "correct": "been",
+    "explanation": "Present Perfect'te \"been\" kullanılır. (O, 5 yıldır burada yaşıyor.)"
+  },
+  {
+    "type": "grammar",
+    "level": "A2",
+    "question": "\"What ___ you doing?\"",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correct": "are",
+    "explanation": "\"You\" ile \"are\" kullanılır. (Ne yapıyorsun?)"
+  },
+  {
+    "type": "word_match",
+    "level": "A2",
+    "question": "\"Interesting\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Sıkıcı",
+      "İlginç",
+      "Eğlenceli",
+      "Zor"
+    ],
+    "correct": "İlginç",
+    "explanation": "Interesting = İlginç"
+  },
+  {
+    "type": "fill_blank",
+    "level": "A2",
+    "question": "I ___ to music now.",
+    "options": [
+      "listen",
+      "listens",
+      "listening",
+      "listened"
+    ],
+    "correct": "listen",
+    "explanation": "\"I\" ile \"listen\" kullanılır. (Ben şimdi müzik dinliyorum.)"
+  },
+  {
+    "type": "grammar",
+    "level": "A2",
+    "question": "\"She ___ to school yesterday.\"",
+    "options": [
+      "go",
+      "goes",
+      "went",
+      "going"
+    ],
+    "correct": "went",
+    "explanation": "Geçmiş zaman (yesterday) için \"went\" kullanılır. (O dün okula gitti.)"
+  },
+  {
+    "type": "fill_blank",
+    "level": "B1",
+    "question": "If I ___ you, I would accept the offer.",
+    "options": [
+      "am",
+      "was",
+      "were",
+      "had been"
+    ],
+    "correct": "were",
+    "explanation": "If clause (Type 2) için \"were\" kullanılır. (Senin yerinde olsam teklifi kabul ederdim.)"
+  },
+  {
+    "type": "fill_blank",
+    "level": "B1",
+    "question": "She ___ here for five years.",
+    "options": [
+      "work",
+      "works",
+      "worked",
+      "has worked"
+    ],
+    "correct": "has worked",
+    "explanation": "For + süre ifadesiyle Present Perfect kullanılır. (O, beş yıldır burada çalışıyor.)"
+  },
+  {
+    "type": "word_match",
+    "level": "B1",
+    "question": "\"Accumulate\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Biriktirmek",
+      "Harcamak",
+      "Çalışmak",
+      "Koşmak"
+    ],
+    "correct": "Biriktirmek",
+    "explanation": "Accumulate = Biriktirmek"
+  },
+  {
+    "type": "grammar",
+    "level": "B1",
+    "question": "\"I am used to ___ early.\" hangisi doğru?",
+    "options": [
+      "wake up",
+      "waking up",
+      "woke up",
+      "waken up"
+    ],
+    "correct": "waking up",
+    "explanation": "\"Used to\" dan sonra V-ing gelir. (Erken kalkmaya alışığım.)"
+  },
+  {
+    "type": "fill_blank",
+    "level": "B1",
+    "question": "I ___ to the cinema yesterday.",
+    "options": [
+      "go",
+      "went",
+      "gone",
+      "going"
+    ],
+    "correct": "went",
+    "explanation": "Geçmiş zaman (yesterday) için \"went\" kullanılır. (Dün sinemaya gittim.)"
+  },
+  {
+    "type": "word_match",
+    "level": "B1",
+    "question": "\"Significant\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Önemsiz",
+      "Önemli",
+      "Büyük",
+      "Küçük"
+    ],
+    "correct": "Önemli",
+    "explanation": "Significant = Önemli"
+  },
+  {
+    "type": "fill_blank",
+    "level": "B1",
+    "question": "They ___ arrived yet.",
+    "options": [
+      "have",
+      "has",
+      "had",
+      "having"
+    ],
+    "correct": "have",
+    "explanation": "\"They\" ile \"have\" kullanılır. (Onlar henüz gelmedi.)"
+  },
+  {
+    "type": "grammar",
+    "level": "B1",
+    "question": "\"She is ___ than me.\" hangisi doğru?",
+    "options": [
+      "tall",
+      "taller",
+      "tallest",
+      "more tall"
+    ],
+    "correct": "taller",
+    "explanation": "İki kişi karşılaştırılırken \"-er\" kullanılır. (O benden daha uzun.)"
+  },
+  {
+    "type": "fill_blank",
+    "level": "B2",
+    "question": "The project was ___ successfully.",
+    "options": [
+      "complete",
+      "completed",
+      "completing",
+      "completes"
+    ],
+    "correct": "completed",
+    "explanation": "Pasif yapıda V3 kullanılır. (Proje başarıyla tamamlandı.)"
+  },
+  {
+    "type": "word_match",
+    "level": "B2",
+    "question": "\"Comprehensive\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Kapsamlı",
+      "Yüzeysel",
+      "Basit",
+      "Karmaşık"
+    ],
+    "correct": "Kapsamlı",
+    "explanation": "Comprehensive = Kapsamlı"
+  },
+  {
+    "type": "grammar",
+    "level": "B2",
+    "question": "Had I known, I ___ earlier.",
+    "options": [
+      "would come",
+      "would have come",
+      "will come",
+      "came"
+    ],
+    "correct": "would have come",
+    "explanation": "Geçmişteki pişmanlık için \"would have + V3\" kullanılır. (Bilseydim daha erken gelirdim.)"
+  },
+  {
+    "type": "fill_blank",
+    "level": "B2",
+    "question": "She suggested ___ to the museum.",
+    "options": [
+      "go",
+      "going",
+      "to go",
+      "went"
+    ],
+    "correct": "going",
+    "explanation": "\"Suggest\" den sonra V-ing kullanılır. (Müzeye gitmeyi önerdi.)"
+  },
+  {
+    "type": "grammar",
+    "level": "B2",
+    "question": "\"The book ___ written by a famous author.\"",
+    "options": [
+      "is",
+      "was",
+      "were",
+      "been"
+    ],
+    "correct": "was",
+    "explanation": "Pasif yapıda geçmiş zaman için \"was\" kullanılır. (Kitap ünlü bir yazar tarafından yazıldı.)"
+  },
+  {
+    "type": "word_match",
+    "level": "B2",
+    "question": "\"Consequence\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Sonuç",
+      "Sebep",
+      "Neden",
+      "Etki"
+    ],
+    "correct": "Sonuç",
+    "explanation": "Consequence = Sonuç"
+  },
+  {
+    "type": "fill_blank",
+    "level": "C1",
+    "question": "The committee ___ reached a unanimous decision.",
+    "options": [
+      "has",
+      "have",
+      "is",
+      "are"
+    ],
+    "correct": "has",
+    "explanation": "Topluluk isimleri (committee) tekil kabul edilir. (Komite oybirliğiyle karar aldı.)"
+  },
+  {
+    "type": "grammar",
+    "level": "C1",
+    "question": "By the time we arrive, they ___ the meeting.",
+    "options": [
+      "will finish",
+      "will have finished",
+      "finish",
+      "finished"
+    ],
+    "correct": "will have finished",
+    "explanation": "\"By the time\" gelecekte tamamlanmışlık bildirir. (Biz vardığımızda onlar toplantıyı bitirmiş olacaklar.)"
+  },
+  {
+    "type": "word_match",
+    "level": "C1",
+    "question": "\"Comprehensive\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Kapsamlı",
+      "Yüzeysel",
+      "Basit",
+      "Karmaşık"
+    ],
+    "correct": "Kapsamlı",
+    "explanation": "Comprehensive = Kapsamlı"
+  },
+  {
+    "type": "fill_blank",
+    "level": "C1",
+    "question": "He is ___ to be the best candidate.",
+    "options": [
+      "considered",
+      "considering",
+      "considers",
+      "consider"
+    ],
+    "correct": "considered",
+    "explanation": "Pasif yapıda \"considered\" kullanılır. (En iyi aday olarak kabul ediliyor.)"
+  },
+  {
+    "type": "grammar",
+    "level": "C1",
+    "question": "\"It is imperative that he ___ the report.\"",
+    "options": [
+      "submit",
+      "submits",
+      "submitted",
+      "submitting"
+    ],
+    "correct": "submit",
+    "explanation": "\"Imperative\" den sonra subjunctive kullanılır. (Raporu sunması zorunludur.)"
+  },
+  {
+    "type": "word_match",
+    "level": "C1",
+    "question": "\"Ambiguous\" kelimesinin Türkçesi nedir?",
+    "options": [
+      "Belirsiz",
+      "Açık",
+      "Net",
+      "Kesin"
+    ],
+    "correct": "Belirsiz",
+    "explanation": "Ambiguous = Belirsiz"
+  }
+]

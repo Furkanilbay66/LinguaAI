@@ -1,0 +1,786 @@
+{% extends "base.html" %} {% block title %}Hakkında - LinguaAI{% endblock %} {%
+block content %}
+<section class="page-header premium-header">
+  <div class="container">
+    <h1 data-aos="fade-up">ℹ️ Hakkında</h1>
+    <p data-aos="fade-up" data-delay="100">
+      LinguaAI projesi hakkında detaylı bilgiler
+    </p>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- HERO SECTION - PROJE TANITIMI -->
+<!-- ============================================ -->
+<section class="about-hero">
+  <div class="container">
+    <div class="about-hero-wrapper" data-aos="fade-up">
+      <div class="about-hero-content">
+        <div class="about-hero-badge">
+          <span class="badge-dot"></span>
+          AI Destekli Dil Öğrenme
+        </div>
+        <h2>
+          Yapay Zeka ile
+          <span class="gradient-text">Dil Seviyenizi</span> Keşfedin
+        </h2>
+        <p>
+          LinguaAI, yapay zeka kullanarak İngilizce kelime seviyenizi belirleyen
+          ve seviyenize uygun kelime listeleri sunan modern bir dil öğrenme
+          sistemidir. A1'den C1'e 5 farklı seviyede 750+ kelime ile çalışır.
+        </p>
+        <div class="about-hero-stats">
+          <div class="about-stat">
+            <span class="about-stat-number">750+</span>
+            <span class="about-stat-label">Kelime</span>
+          </div>
+          <div class="about-stat">
+            <span class="about-stat-number">5</span>
+            <span class="about-stat-label">Seviye</span>
+          </div>
+          <div class="about-stat">
+            <span class="about-stat-number">%92</span>
+            <span class="about-stat-label">Doğruluk</span>
+          </div>
+          <div class="about-stat">
+            <span class="about-stat-number">3</span>
+            <span class="about-stat-label">Kelime Türü</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-hero-image">
+        <div class="about-hero-card">
+          <div class="about-hero-card-icon">🧠</div>
+          <h4>Nasıl Çalışır?</h4>
+          <div class="about-hero-card-steps">
+            <div class="step">
+              <span class="step-number">1</span>
+              <span class="step-text">Kelime Gir</span>
+            </div>
+            <div class="step">
+              <span class="step-number">2</span>
+              <span class="step-text">AI Analizi</span>
+            </div>
+            <div class="step">
+              <span class="step-number">3</span>
+              <span class="step-text">Seviye Belirle</span>
+            </div>
+            <div class="step">
+              <span class="step-number">4</span>
+              <span class="step-text">Öğrenmeye Başla</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- ÖZELLİKLER - KELİME HAVUZU & MODEL -->
+<!-- ============================================ -->
+<section class="about-features">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <h2>🚀 <span class="gradient-text">Sistem</span> Özellikleri</h2>
+      <p>LinguaAI'yi güçlü kılan özellikler</p>
+    </div>
+
+    <div class="about-features-grid">
+      <!-- Kelime Havuzu -->
+      <div class="about-feature-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="about-feature-icon">📚</div>
+        <h3>Kelime Havuzu</h3>
+        <div class="about-feature-stats">
+          <div class="feature-stat">
+            <span class="stat-number">750+</span>
+            <span class="stat-label">Toplam Kelime</span>
+          </div>
+          <div class="feature-stat">
+            <span class="stat-number">5</span>
+            <span class="stat-label">Seviye (A1-C1)</span>
+          </div>
+          <div class="feature-stat">
+            <span class="stat-number">3</span>
+            <span class="stat-label">Kelime Türü</span>
+          </div>
+        </div>
+        <ul class="about-feature-list">
+          <li><i class="fas fa-check-circle"></i> Her seviyede 50 sıfat</li>
+          <li><i class="fas fa-check-circle"></i> Her seviyede 50 zarf</li>
+          <li><i class="fas fa-check-circle"></i> Her seviyede 50 fiil</li>
+          <li>
+            <i class="fas fa-check-circle"></i> Güncel ve kullanışlı kelimeler
+          </li>
+        </ul>
+      </div>
+
+      <!-- Model -->
+      <div class="about-feature-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="about-feature-icon">🧠</div>
+        <h3>Yapay Zeka Modeli</h3>
+        <div class="about-feature-stats">
+          <div class="feature-stat">
+            <span class="stat-number">%92+</span>
+            <span class="stat-label">Doğruluk</span>
+          </div>
+          <div class="feature-stat">
+            <span class="stat-number">3</span>
+            <span class="stat-label">Özellik</span>
+          </div>
+          <div class="feature-stat">
+            <span class="stat-number">5</span>
+            <span class="stat-label">Sınıf</span>
+          </div>
+        </div>
+        <ul class="about-feature-list">
+          <li>
+            <i class="fas fa-check-circle"></i> Random Forest Sınıflandırma
+          </li>
+          <li><i class="fas fa-check-circle"></i> Kelime uzunluğu analizi</li>
+          <li><i class="fas fa-check-circle"></i> Hece sayısı tespiti</li>
+          <li><i class="fas fa-check-circle"></i> Kelime türü belirleme</li>
+        </ul>
+      </div>
+
+      <!-- Teknolojiler -->
+      <div class="about-feature-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="about-feature-icon">🛠️</div>
+        <h3>Teknolojiler</h3>
+        <div class="about-tech-grid">
+          <span class="tech-tag">Python 3.11</span>
+          <span class="tech-tag">Flask</span>
+          <span class="tech-tag">Scikit-learn</span>
+          <span class="tech-tag">Pandas</span>
+          <span class="tech-tag">NumPy</span>
+          <span class="tech-tag">Joblib</span>
+          <span class="tech-tag">Matplotlib</span>
+          <span class="tech-tag">Seaborn</span>
+          <span class="tech-tag">HTML5</span>
+          <span class="tech-tag">CSS3</span>
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">Font Awesome</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- SEVİYE DETAYLARI -->
+<!-- ============================================ -->
+<section class="about-levels">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <h2>📊 <span class="gradient-text">Seviye</span> Dağılımı</h2>
+      <p>Her seviyede 150 kelime ile kapsamlı öğrenme</p>
+    </div>
+
+    <div class="about-levels-grid" data-aos="fade-up">
+      <div class="level-card level-a1">
+        <div class="level-header">
+          <span class="level-badge">A1</span>
+          <span class="level-name">Başlangıç</span>
+        </div>
+        <div class="level-stats">
+          <span>📝 50 Sıfat</span>
+          <span>📝 50 Zarf</span>
+          <span>📝 50 Fiil</span>
+        </div>
+        <div class="level-progress">
+          <div class="level-progress-bar" style="width: 100%"></div>
+        </div>
+        <span class="level-total">150 Kelime</span>
+      </div>
+
+      <div class="level-card level-a2">
+        <div class="level-header">
+          <span class="level-badge">A2</span>
+          <span class="level-name">Temel</span>
+        </div>
+        <div class="level-stats">
+          <span>📝 50 Sıfat</span>
+          <span>📝 50 Zarf</span>
+          <span>📝 50 Fiil</span>
+        </div>
+        <div class="level-progress">
+          <div class="level-progress-bar" style="width: 100%"></div>
+        </div>
+        <span class="level-total">150 Kelime</span>
+      </div>
+
+      <div class="level-card level-b1">
+        <div class="level-header">
+          <span class="level-badge">B1</span>
+          <span class="level-name">Orta</span>
+        </div>
+        <div class="level-stats">
+          <span>📝 50 Sıfat</span>
+          <span>📝 50 Zarf</span>
+          <span>📝 50 Fiil</span>
+        </div>
+        <div class="level-progress">
+          <div class="level-progress-bar" style="width: 100%"></div>
+        </div>
+        <span class="level-total">150 Kelime</span>
+      </div>
+
+      <div class="level-card level-b2">
+        <div class="level-header">
+          <span class="level-badge">B2</span>
+          <span class="level-name">Orta-İleri</span>
+        </div>
+        <div class="level-stats">
+          <span>📝 50 Sıfat</span>
+          <span>📝 50 Zarf</span>
+          <span>📝 50 Fiil</span>
+        </div>
+        <div class="level-progress">
+          <div class="level-progress-bar" style="width: 100%"></div>
+        </div>
+        <span class="level-total">150 Kelime</span>
+      </div>
+
+      <div class="level-card level-c1">
+        <div class="level-header">
+          <span class="level-badge">C1</span>
+          <span class="level-name">İleri</span>
+        </div>
+        <div class="level-stats">
+          <span>📝 50 Sıfat</span>
+          <span>📝 50 Zarf</span>
+          <span>📝 50 Fiil</span>
+        </div>
+        <div class="level-progress">
+          <div class="level-progress-bar" style="width: 100%"></div>
+        </div>
+        <span class="level-total">150 Kelime</span>
+      </div>
+    </div>
+
+    <div class="about-total" data-aos="fade-up">
+      <div class="about-total-content">
+        <span class="about-total-number">750+</span>
+        <span class="about-total-label">Toplam Kelime</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- GELİŞTİRİCİ -->
+<!-- ============================================ -->
+<section class="about-developer">
+  <div class="container">
+    <div class="developer-card-modern" data-aos="fade-up">
+      <div class="developer-avatar-wrapper">
+        <div class="developer-avatar">👨‍💻</div>
+        <div class="developer-status">
+          <span class="status-dot"></span>
+          Aktif
+        </div>
+      </div>
+      <div class="developer-info">
+        <h3>Furkan İlbay</h3>
+        <p class="developer-title">Makine Öğrenmesi & Full-Stack Geliştirici</p>
+        <p class="developer-bio">
+          Yapay zeka ve makine öğrenmesi alanında çalışmalar yapıyorum. Flask,
+          Python, Scikit-learn ile modern web uygulamaları geliştiriyorum.
+        </p>
+        <div class="developer-socials">
+          <a href="#" class="social-link github"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a href="#" class="social-link linkedin"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a href="#" class="social-link twitter"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="#" class="social-link email"
+            ><i class="fas fa-envelope"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- CSS (style.css'ye EKLENECEK) -->
+<!-- ============================================ -->
+<style>
+  /* ABOUT HERO */
+  .about-hero {
+    padding: 60px 0 40px;
+  }
+
+  .about-hero-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .about-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    background: rgba(108, 99, 255, 0.15);
+    border: 1px solid rgba(108, 99, 255, 0.2);
+    border-radius: 50px;
+    font-size: 0.8rem;
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+
+  .about-hero-content h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .about-hero-content p {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 500px;
+  }
+
+  .about-hero-stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+  }
+
+  .about-stat {
+    text-align: center;
+  }
+
+  .about-stat-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .about-stat-label {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+  }
+
+  /* ABOUT HERO CARD */
+  .about-hero-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 30px;
+    text-align: center;
+  }
+
+  .about-hero-card-icon {
+    font-size: 3rem;
+    margin-bottom: 12px;
+  }
+
+  .about-hero-card h4 {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+  }
+
+  .about-hero-card-steps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-sm);
+  }
+
+  .step-number {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+
+  .step-text {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+  }
+
+  /* ABOUT FEATURES */
+  .about-features {
+    padding: 60px 0;
+  }
+
+  .about-features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+
+  .about-feature-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 30px;
+    transition: var(--transition);
+  }
+
+  .about-feature-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(108, 99, 255, 0.3);
+  }
+
+  .about-feature-icon {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+  }
+
+  .about-feature-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+  }
+
+  .about-feature-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .feature-stat {
+    text-align: center;
+    padding: 8px;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-sm);
+  }
+
+  .feature-stat .stat-number {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  .feature-stat .stat-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+  }
+
+  .about-feature-list {
+    list-style: none;
+    padding: 0;
+  }
+
+  .about-feature-list li {
+    padding: 6px 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .about-feature-list li i {
+    color: var(--success);
+  }
+
+  /* TECH TAGS */
+  .about-tech-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .tech-tag {
+    padding: 4px 12px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+  }
+
+  /* ABOUT LEVELS */
+  .about-levels {
+    padding: 60px 0;
+    background: var(--bg-secondary);
+  }
+
+  .about-levels-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+  }
+
+  .level-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 20px;
+    text-align: center;
+    transition: var(--transition);
+  }
+
+  .level-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .level-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+
+  .level-badge {
+    font-size: 1.5rem;
+    font-weight: 800;
+  }
+
+  .level-card.level-a1 .level-badge {
+    color: #4ecdc4;
+  }
+  .level-card.level-a2 .level-badge {
+    color: #45b7d1;
+  }
+  .level-card.level-b1 .level-badge {
+    color: #96ceb4;
+  }
+  .level-card.level-b2 .level-badge {
+    color: #ffeaa7;
+  }
+  .level-card.level-c1 .level-badge {
+    color: #ff6b6b;
+  }
+
+  .level-name {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+  }
+
+  .level-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+  }
+
+  .level-progress {
+    width: 100%;
+    height: 4px;
+    background: var(--bg-secondary);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+
+  .level-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    border-radius: 2px;
+  }
+
+  .level-total {
+    display: block;
+    margin-top: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--primary);
+  }
+
+  /* ABOUT TOTAL */
+  .about-total {
+    margin-top: 40px;
+    text-align: center;
+  }
+
+  .about-total-content {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 40px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+  }
+
+  .about-total-number {
+    font-size: 3rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .about-total-label {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+  }
+
+  /* DEVELOPER CARD */
+  .about-developer {
+    padding: 60px 0;
+  }
+
+  .developer-card-modern {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 40px;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .developer-avatar-wrapper {
+    text-align: center;
+  }
+
+  .developer-avatar {
+    font-size: 4rem;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-secondary);
+    border-radius: 50%;
+    border: 2px solid var(--border-color);
+  }
+
+  .developer-status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    color: var(--success);
+    margin-top: 8px;
+    justify-content: center;
+  }
+
+  .status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--success);
+    animation: pulse-dot 2s ease-in-out infinite;
+  }
+
+  .developer-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 4px;
+  }
+
+  .developer-title {
+    color: var(--primary);
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+
+  .developer-bio {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+    line-height: 1.6;
+  }
+
+  .developer-socials {
+    display: flex;
+    gap: 12px;
+  }
+
+  .social-link {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+    transition: var(--transition);
+  }
+
+  .social-link:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+    transform: translateY(-2px);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 992px) {
+    .about-hero-wrapper {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+    .about-hero-content p {
+      margin: 0 auto;
+    }
+    .about-hero-stats {
+      justify-content: center;
+    }
+    .about-features-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .about-levels-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (max-width: 768px) {
+    .about-features-grid {
+      grid-template-columns: 1fr;
+    }
+    .about-levels-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .about-hero-stats {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .developer-card-modern {
+      flex-direction: column;
+      text-align: center;
+      padding: 30px;
+    }
+    .developer-socials {
+      justify-content: center;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .about-levels-grid {
+      grid-template-columns: 1fr;
+    }
+    .about-hero-card-steps {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+{% endblock %}
